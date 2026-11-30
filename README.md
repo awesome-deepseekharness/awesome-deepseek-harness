@@ -264,6 +264,7 @@ The hottest category — giving text-only models "eyes."
 | [EthanYoQ/Invoice-Downloader](https://github.com/EthanYoQ/Invoice-Downloader) | DSH bundle for local IMAP invoice download, OCR, archival, and Excel reimbursement summaries | 415 |
 | [SuperJJ007/papermachine](https://github.com/SuperJJ007/papermachine) | Desktop data-analysis app built on DeepSeek Harness, running local Python and R with inspectable execution steps and chart/table provenance. | 59 |
 | [pavel-logachev/dsh-mobile](https://github.com/pavel-logachev/dsh-mobile) | Native Android app + host plugin for DSH: all project chats, photos/files, steer, agent questions; QR pairing, Wi-Fi/Tailscale, no cloud | 1 |
+| [bekov001/dsh-android](https://github.com/bekov001/dsh-android) | Native Android messenger client for DeepSeek Harness (Kotlin + Jetpack Compose, no WebView, 2.5 MB APK, MIT): pin sessions as named chats, live streaming over WebSocket mux, Keystore-encrypted pairing, built-in demo mode (pairs via `@linxin666/dsh-remote-web-ui`; approval cards not yet implemented) | 1 |
 
 ---
 
