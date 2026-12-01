@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-11-27",
-    "zh": "2026-11-27"
+    "en": "2026-11-30",
+    "zh": "2026-11-30"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -1186,12 +1186,12 @@
       "zhTitle": "Skills 与技能包",
       "items": [
         {
-          "name": "titanwings/colleague-skill",
-          "url": "https://github.com/titanwings/colleague-skill",
-          "desc": "Digital Life 1.0: transforming cold farewells into warm skills",
-          "stars": 24710,
-          "zhName": "titanwings/colleague-skill",
-          "zhDesc": "数字生命 1.0:将离别化为温暖 Skill"
+          "name": "titanwings/distilly",
+          "url": "https://github.com/titanwings/distilly",
+          "desc": "Distilly (formerly Colleague Skill): distill a person's experience, judgment and voice into reusable Persona Skills for agents",
+          "stars": 26914,
+          "zhName": "titanwings/distilly",
+          "zhDesc": "Distilly（原同事 Skill）：把一个人的经验、判断与表达方式蒸馏成可复用的 Persona Skill，供 agent 调用"
         },
         {
           "name": "tt-a1i/archify",

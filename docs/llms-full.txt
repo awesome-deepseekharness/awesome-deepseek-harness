@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-11-27; Chinese 2026-11-27. Star counts are snapshots, not live data.
+README last commits: English 2026-11-30; Chinese 2026-11-30. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -1542,15 +1542,15 @@ Stars (README snapshot): 0
 ## Skills / Skills 与技能包
 
 
-### titanwings/colleague-skill
+### titanwings/distilly
 
-Repository: https://github.com/titanwings/colleague-skill
+Repository: https://github.com/titanwings/distilly
 
-Digital Life 1.0: transforming cold farewells into warm skills
+Distilly (formerly Colleague Skill): distill a person's experience, judgment and voice into reusable Persona Skills for agents
 
-数字生命 1.0:将离别化为温暖 Skill
+Distilly（原同事 Skill）：把一个人的经验、判断与表达方式蒸馏成可复用的 Persona Skill，供 agent 调用
 
-Stars (README snapshot): 24710
+Stars (README snapshot): 26914
 
 
 ### tt-a1i/archify
