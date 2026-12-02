@@ -266,6 +266,7 @@ The hottest category — giving text-only models "eyes."
 | [pavel-logachev/dsh-mobile](https://github.com/pavel-logachev/dsh-mobile) | Native Android app + host plugin for DSH: all project chats, photos/files, steer, agent questions; QR pairing, Wi-Fi/Tailscale, no cloud | 1 |
 
 ---
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Create styled motion videos in DeepSeek Harness from one prompt with 117+ free styles from [lovideo.ai](https://lovideo.ai), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS & music, and MP4/Jianying export (`dsh plugin add dsh-lovideo`).
 
 ## 🧱 Core Infrastructure
 
