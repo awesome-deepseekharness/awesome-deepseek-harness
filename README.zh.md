@@ -223,6 +223,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。 | 10 |
 | [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) | 给模型一个 `generate_image` 工具，用你供应商的生图模型出图：图直接显示在对话里，「图片」面板收成图库，每张图标出费用，支持参考图改图和循环 GIF 动图。安装：`dsh plugin --profile web add @kadaliao/dsh-images`。 | 0 |
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | 显示整轮 token 用量、DeepSeek 估算费用和本地会话总账；安装：`dsh plugin --profile web add @mimier/dsh-costline@0.1.0`。 | 0 |
+| [veritaswiki/dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) | 主力模型卡住时的跨模型专家团：并行只读取证 → 交叉互审 → 可选终裁并下发指派单，带硬性步数与时长收口契约，必定给出裁决；不预置阵容，首次使用需自行配置。安装：`dsh plugin --profile web add dsh-expert-panel`。 | 0 |
 
 ### 📚 Skills 与技能包
 
