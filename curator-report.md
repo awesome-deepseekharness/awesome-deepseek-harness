@@ -1,132 +1,66 @@
-# curator-report.md — 2026-11-28 10:26 UTC
+# curator-report.md — 2026-12-04 13:41 UTC
 
 ## Summary
-
-No PR or Issue event, so this run is a general health audit. Both READMEs are structurally healthy and perfectly in sync (183 entries each, identical row order, no duplicate `owner/repo`), and the milestone CTA matches live stars exactly (47 → 100, 53 to go). Two deterministic issues surfaced: one listed project was renamed upstream (`titanwings/colleague-skill` → `titanwings/distilly`, patched in both READMEs), and the per-row star column is still the 2026-09-14 snapshot with a median drift of ~+24% across a 10-row sample.
+No PR or Issue event was supplied (`GH_PR` / `GH_ISSUE` unset), so this run is a general health audit only; no new project was proposed for admission. The bilingual tables are structurally consistent (176 GitHub repo rows each, identical positions, no duplicate `owner/repo`), and the first-milestone CTA is accurate against the live API. A 7-row star-drift sample found two entries with >20% drift (`tt-a1i/archify`, `PerryLink/dsh-auto-review`) and one at ~16% (`volcengine/OpenViking`), consistent with the README footer noting counts are as of 2026-09-14.
 
 ## Preliminary Checks
 
-| Check | Result |
-| --- | --- |
-| Event type | none (no PR, no Issue) — health audit only |
-| README.md rows | 176 GitHub rows + 7 non-GitHub entries = 183 entries |
-| README.zh.md rows | 176 GitHub rows + 7 non-GitHub entries = 183 entries |
-| Bilingual parity | identical row order, line numbers align 1:1 (57–290) |
-| Duplicates | none — no repeated `owner/repo` across either table |
-| Milestone CTA (EN) | `47 → 100 stars ... (53 to go)` — matches live 47 ✅ |
-| Milestone CTA (ZH) | `47 → 100 颗星 ... （还差 53）` — matches live 47 ✅ |
-| Site entry count | `docs/index.html` claims 183 — consistent with the tables ✅ |
-| Star drift sample | 10 rows checked, 5 exceed +20%, median ≈ +24% ⚠️ |
-| Deep links sampled | `Q00/ouroboros/tree/main/integrations/dsh-plugin`, `volcengine/OpenViking/tree/main/examples/dsh-memory-plugin` — both resolve ✅ |
-| Renamed project | `titanwings/colleague-skill` 301-redirects to `titanwings/distilly` ⚠️ (patched) |
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Event type | No PR / no Issue — health audit only | `GH_PR=` / `GH_ISSUE=`; preChecks: "No PR/Issue event" |
+| Title convention | N/A (no PR) | — |
+| Bilingual tables | PASS — 176 GitHub repo rows in each README, same line positions (57–290) | `grep` on README.md / README.zh.md |
+| Duplicates | PASS — no duplicate `owner/repo` among table rows in either README | `grep` on both READMEs |
+| Star live-vs-PR | N/A (no PR); CTA checked separately below | — |
+| CTA milestone | PASS — live 47; CTA 47 → 100, 53 to go; goal preserved, remaining = max(100−47,0) = 53 | `gh-read repos/awesome-deepseekharness/awesome-deepseek-harness`; README.md / README.zh.md line 26 |
+| dsh-plugin topic | N/A for admission; spot-checked rows all carry `dsh-plugin` in live topics | `gh-read` samples |
+| Files | N/A (no PR diff) | — |
 
-Author trust: n/a — no PR or Issue author in this event.
+Author trust: N/A — no PR/Issue author in this event; no trust-based scrutiny required.
 
 ## New Project Verification
-
-No new project proposal was submitted, so the section below covers the one project whose identity changed on this audit.
-
-**`titanwings/distilly`** (formerly `titanwings/colleague-skill`, listed under 📚 Skills)
-
-| Item | Evidence |
-| --- | --- |
-| Repo exists | `gh-read repos/titanwings/colleague-skill` returns `full_name: titanwings/distilly` — GitHub follows the rename |
-| Rename confirmed | Rendered page at the old URL is `/titanwings/distilly`, header reads "Formerly: Colleague Skill / colleague-skill" |
-| Topics | `dsh-plugin`, `deepseek-harness`, `agent-skills`, `meta-skill` … present ✅ |
-| Stars | 26,914 (page renders 26.9k) — README had 24,710 |
-| License | MIT ✅ |
-| DSH relevance | README documents native local Skill discovery for DeepSeek Harness among 8 supported hosts; install via `git clone https://github.com/titanwings/distilly <SKILL_DIR>` or agent-driven install |
-| Category fit | still 📚 Skills ✅ |
-
-**`QwenLM/Qwen-MM-Plugins`** (existing row, sampled) — 3,216 stars (README: 2,817), Apache-2.0, but `topics: []` — it carries no `dsh-plugin` topic. It is a cross-harness multimodal layer rather than a dsh-only plugin, so this is a pre-existing exception rather than a regression; flagged for a maintainer call, not patched.
+No new project proposal was submitted in this event, so there is no admission candidate to verify. As a link-liveness spot-check (not an admission), `tt-a1i/archify` was verified: repo exists (live `stargazers_count` 103,241), `dsh-plugin` topic present, license Apache-2.0 (MIT also present), README documents the DSH install `dsh plugin --profile web add @tt-a1i/archify-dsh@1.2.0`, and the GitHub page renders live. This is reported only as health evidence; the table still lists 61,772 stars for this row.
 
 ## Maintainer Review Opinion
 
-RECOMMEND: Request changes — confidence high.
+RECOMMEND: Needs discussion — confidence medium.
 
-Rationale: The audit is deterministic and the two required changes are both evidence-backed rather than judgment calls. First, `titanwings/colleague-skill` no longer exists as a name: both the API lookup and the rendered page resolve to `titanwings/distilly` ("Formerly: Colleague Skill"), so the row's display name, link and description were stale even though the old URL still 301-redirects; I patched both READMEs. Second, the per-row star column is a 2026-09-14 snapshot (stated explicitly at `README.zh.md:327`) and is now materially wrong — a 10-row sample shows a median drift of about +24%, with `dsh-market` 3,887 → 13,706 and `archify` 61,772 → 101,102. Note that `scripts/update-repo-stars.mjs` only rewrites the milestone CTA, which is why the CTA is correct while the table is not; the per-row refresh is a separate pass and should be scheduled before the next directory release. Everything else is clean: bilingual parity, zero duplicates, milestone arithmetic, and every sampled deep link. Author trust: n/a (no PR/Issue author), so no risk-adjusted scrutiny was needed.
+Rationale: With no PR/Issue event there is nothing to approve or request changes on; the recommendation flags the audit outcome for maintainer awareness. The list is structurally healthy — bilingual parity, no duplicates, and an accurate, auto-refreshed milestone CTA (47/100, 53 to go, verified against the live API) — but the sampled star counts show two rows well beyond the 20% drift threshold (`tt-a1i/archify` 61,772 → 103,241, ~67%; `PerryLink/dsh-auto-review` 169 → 256, ~52%) and one near it (`volcengine/OpenViking` 37,172 → 43,208, ~16%). The refresh script only updates the milestone, not per-row stars, so these rows are stale by design (README footer: counts as of 2026-09-14); a manual star refresh is suggested, not blocking. Confidence is medium because findings are based on a 7-row sample, not a full-table sweep. Author trust: N/A (no author in this event).
 
 ## Auto Labels
-
-None applied — no PR or Issue event, so `scripts/curate.mjs` has nothing to label. No `ai-draft`, `needs-review` or `curator` writes were requested.
+No labels computed — no PR/Issue event to triage. For a future PR event, the runner applies `auto-labeled` + `needs-review` (plus `plugin`/`curator`/`ai-draft`/etc. per the smart rules in curator.md).
 
 ## Repo Health
-
-- **Star drift:** 5 of 10 sampled rows drifted more than 20%; median ≈ +24%. Full sample below.
-- **Broken links:** none found. The two `tree/` deep links tested resolve to real directories, and all 10 API lookups returned live repos.
-- **Renamed/moved:** `titanwings/colleague-skill` → `titanwings/distilly` (fixed in both READMEs).
-- **Duplicates:** none across 176 GitHub rows in either file.
-- **Bilingual sync:** intact — same 183 entries in the same order; no missing ZH row.
-- **Milestone:** correct in both languages, no refresh needed this run.
-- **Minor hygiene:** `docs/catalog.json`, `docs/llms-full.txt` and the two `docs/**/index.html` pages still contain the old `colleague-skill` slug; they are generated by `site/scripts/publish.mjs` and will pick up the fix on the next build. Root-level `r.md` / `rzh.md` are full duplicate copies of the READMEs and are not referenced by any script — likely scratch files, worth confirming they are not published.
-
-Star drift sample (listed → live, via `gh-read`):
-
-| Project | Listed | Live | Delta |
-| --- | --- | --- | --- |
-| dsh-market/dsh-market | 3,887 | 13,706 | +252.6% |
-| tt-a1i/archify | 61,772 | 101,102 | +63.7% |
-| omdsh-dev/DSH-better-sidebar | 3,593 | 5,366 | +49.3% |
-| liustack/modlens | 3,962 | 5,106 | +28.9% |
-| cordiverse/cordis | 8,488 | 10,073 | +18.7% |
-| zhu1090093659/dsh-web | 9,270 | 10,674 | +15.1% |
-| anywhere-labs/dsh-desktop | 32,280 | 36,984 | +14.6% |
-| QwenLM/Qwen-MM-Plugins | 2,817 | 3,216 | +14.2% |
-| titanwings/distilly | 24,710 | 26,914 | +8.9% |
-| deepseek-ai/deepseek-harness | 104.5k | 288,216 | +175.8% |
+- **CTA milestone:** live `stargazers_count` = 47; both READMEs say `47 → 100 ... (53 to go)` / `47 → 100 ...（还差 53）`. Goal 100 preserved; remaining = 53. Accurate — no star-refresh diff to apply. `scripts/update-repo-stars.mjs` touches only this milestone, not table rows.
+- **Item counts / bilingual parity:** 176 GitHub table rows in README.md and 176 in README.zh.md, at identical line numbers (57–290). No duplicate `owner/repo` found in either table.
+- **Star-drift sample (README → live via gh-read):**
+  | Repo | README | Live | Drift |
+  | --- | --- | --- | --- |
+  | `tt-a1i/archify` | 61,772 | 103,241 | +67.1% (>20%) |
+  | `PerryLink/dsh-auto-review` | 169 | 256 | +51.5% (>20%) |
+  | `volcengine/OpenViking` | 37,172 | 43,208 | +16.2% |
+  | `dsh-market/dsh-market` | 14,153 | 14,154 | +0.007% |
+  | `liustack/modlens` | 5,146 | 5,147 | +0.02% |
+  | `anywhere-labs/dsh-desktop` | 37,294 | 37,295 | +0.003% |
+  | `Nagi-ovo/dsh-find-plugins` | 183 | 183 | 0% |
+- **Broken links:** `https://github.com/tt-a1i/archify` fetched live successfully with full README content; all sampled repos resolved via `gh-read` with matching `full_name` (no dead/renamed repos in the sample).
 
 ## Proposed Patches
-
-Applied locally to both READMEs (one row each, no other edits):
-
-```diff
---- a/README.md
-+++ b/README.md
-@@ -231 +231 @@
--| [titanwings/colleague-skill](https://github.com/titanwings/colleague-skill) | Digital Life 1.0: transforming cold farewells into warm skills | 24710 |
-+| [titanwings/distilly](https://github.com/titanwings/distilly) | Distilly (formerly Colleague Skill): distill a person's experience, judgment and voice into reusable Persona Skills for agents | 26914 |
-```
-
-```diff
---- a/README.zh.md
-+++ b/README.zh.md
-@@ -231 +231 @@
--| [titanwings/colleague-skill](https://github.com/titanwings/colleague-skill) | 数字生命 1.0:将离别化为温暖 Skill | 24710 |
-+| [titanwings/distilly](https://github.com/titanwings/distilly) | Distilly（原同事 Skill）：把一个人的经验、判断与表达方式蒸馏成可复用的 Persona Skill，供 agent 调用 | 26914 |
-```
+none — no README edits made. The milestone CTA is already correct, and per-row star values are designated for periodic maintainer refresh (footer dates them 2026-09-14); auto-patching a handful of sampled rows without a full-table sweep would leave the list inconsistent.
 
 ## Next Steps
-
-```bash
-# 1. Regenerate the published site data so catalog.json / llms-full.txt / index.html drop the old slug
-node site/scripts/publish.mjs
-
-# 2. Land the rename fix as a normal bilingual docs PR
-git checkout -b fix/distilly-rename
-git add README.md README.zh.md docs/
-git commit -m "docs: rename titanwings/colleague-skill to titanwings/distilly"
-gh pr create --title "docs: rename titanwings/colleague-skill to titanwings/distilly" --body "Repo renamed upstream; old URL 301-redirects. Verified dsh-plugin topic, MIT, 26.9k stars."
-
-# 3. Schedule the per-row star refresh (separate from the milestone script) and bump the
-#    snapshot date at README.zh.md:327 when it lands.
-```
+No PR/Issue event — no `gh pr comment` / `gh pr edit` needed. Suggested maintainer follow-up: refresh the three drifted rows (`tt-a1i/archify`, `PerryLink/dsh-auto-review`, `volcengine/OpenViking`) in both READMEs using `node scripts/curate.mjs gh-read repos/<owner>/<repo>`, or run a full-table star refresh. Re-run the curator when a PR/Issue event is present for triage and labeling.
 
 ## Sources
+- Local files: `.opencode/agent/curator.md`, `README.md` (lines 26, 57–290, 327), `README.zh.md` (line 26, tables), `CONTRIBUTING.md`, `scripts/update-repo-stars.mjs`
+- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness`
+- `node scripts/curate.mjs gh-read repos/dsh-market/dsh-market`
+- `node scripts/curate.mjs gh-read repos/liustack/modlens`
+- `node scripts/curate.mjs gh-read repos/tt-a1i/archify`
+- `node scripts/curate.mjs gh-read repos/anywhere-labs/dsh-desktop`
+- `node scripts/curate.mjs gh-read repos/volcengine/OpenViking`
+- `node scripts/curate.mjs gh-read repos/Nagi-ovo/dsh-find-plugins`
+- `node scripts/curate.mjs gh-read repos/PerryLink/dsh-auto-review`
+- `webfetch https://github.com/tt-a1i/archify`
 
-- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` — 47 stars, CC0-1.0, `dsh-plugin` topic
-- `node scripts/curate.mjs gh-read repos/dsh-market/dsh-market` — 13,706 stars
-- `node scripts/curate.mjs gh-read repos/liustack/modlens` — 5,106 stars
-- `node scripts/curate.mjs gh-read repos/zhu1090093659/dsh-web` — 10,674 stars
-- `node scripts/curate.mjs gh-read repos/anywhere-labs/dsh-desktop` — 36,984 stars
-- `node scripts/curate.mjs gh-read repos/titanwings/colleague-skill` — resolves to `titanwings/distilly`, 26,914 stars, MIT, `dsh-plugin`
-- `node scripts/curate.mjs gh-read repos/tt-a1i/archify` — 101,102 stars
-- `node scripts/curate.mjs gh-read repos/deepseek-ai/deepseek-harness` — 288,216 stars
-- `node scripts/curate.mjs gh-read repos/omdsh-dev/DSH-better-sidebar` — 5,366 stars
-- `node scripts/curate.mjs gh-read repos/QwenLM/Qwen-MM-Plugins` — 3,216 stars, empty topics
-- `node scripts/curate.mjs gh-read repos/cordiverse/cordis` — 10,073 stars
-- https://github.com/titanwings/colleague-skill — 301 → `/titanwings/distilly`, "Formerly: Colleague Skill"
-- https://github.com/Q00/ouroboros/tree/main/integrations/dsh-plugin — resolves
-- https://github.com/volcengine/OpenViking/tree/main/examples/dsh-memory-plugin — resolves
-- Local files: `README.md`, `README.zh.md`, `CONTRIBUTING.md`, `scripts/update-repo-stars.mjs`, `site/scripts/publish.mjs`, `docs/catalog.json`, `docs/llms-full.txt`, `docs/index.html`
-
-<sub>model: opencode/deepseek-v4.1-flash-free</sub>
+<sub>model: opencode/hy4-flash-free</sub>
