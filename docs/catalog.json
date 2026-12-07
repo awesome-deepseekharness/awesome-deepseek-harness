@@ -9,15 +9,15 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-11-30",
-    "zh": "2026-11-30"
+    "en": "2026-12-06",
+    "zh": "2026-12-06"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
     "zh": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.zh.md"
   },
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
-  "repositoryStars": 48,
+  "repositoryStars": 49,
   "firstStarGoal": 100,
   "total": 183,
   "groups": [
