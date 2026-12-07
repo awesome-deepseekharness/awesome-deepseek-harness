@@ -22,7 +22,7 @@ The plugin market inside DeepSeek Harness — browse, search, one-click install
 
 DSH 内置插件市场:浏览、搜索、一键安装
 
-Stars (README snapshot): 3887
+Stars (README snapshot): 14153
 
 
 ### bradeGithub/DSH-Plugins-Marketplace
@@ -44,7 +44,7 @@ A DSH skill that finds, installs, and verifies GitHub plugins
 
 帮 DSH 搜索、安装并验证插件的 Skill
 
-Stars (README snapshot): 172
+Stars (README snapshot): 183
 
 
 ### AdamPlatin123/dsh-plugin-radar
@@ -80,7 +80,7 @@ The first vision plugin for DSH: paste an image, get structured JSON evidence (O
 
 全网第一个 DSH 视觉插件:粘贴图片即得结构化 JSON 证据(OCR、版面、语义)
 
-Stars (README snapshot): 3962
+Stars (README snapshot): 5146
 
 
 ### Anionex/dsh-vision-toolkit
@@ -375,7 +375,7 @@ Plugin & skin collection for the DSH Web UI: task board, git graph, right-side p
 
 DSH Web UI 插件与皮肤合集:任务看板、git 图、右侧面板、移动端 UI、宠物、实时 token 统计、皮肤中心
 
-Stars (README snapshot): 9270
+Stars (README snapshot): 10738
 
 
 ### Small-tailqwq/dsh-deep-whale
@@ -408,7 +408,7 @@ A complete sidebar workbench: file rendering/editing, terminal, Git, subagents, 
 
 侧边栏完整工作台:文件渲染编辑/终端/Git/子代理,支持三方扩展页面
 
-Stars (README snapshot): 3593
+Stars (README snapshot): 5425
 
 
 ### omdsh-dev/dsh-annotation
@@ -653,7 +653,7 @@ A modern desktop experience for the DSH ecosystem
 
 为 DSH 生态打造的现代化桌面端体验
 
-Stars (README snapshot): 32280
+Stars (README snapshot): 37294
 
 
 ### hust-open-atom-club/oh-dsh

@@ -17,7 +17,7 @@
     "zh": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.zh.md"
   },
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
-  "repositoryStars": 49,
+  "repositoryStars": 50,
   "firstStarGoal": 100,
   "total": 183,
   "groups": [
@@ -30,7 +30,7 @@
           "name": "dsh-market/dsh-market",
           "url": "https://github.com/dsh-market/dsh-market",
           "desc": "The plugin market inside DeepSeek Harness — browse, search, one-click install",
-          "stars": 3887,
+          "stars": 14153,
           "zhName": "dsh-market/dsh-market",
           "zhDesc": "DSH 内置插件市场:浏览、搜索、一键安装"
         },
@@ -46,7 +46,7 @@
           "name": "Nagi-ovo/dsh-find-plugins",
           "url": "https://github.com/Nagi-ovo/dsh-find-plugins",
           "desc": "A DSH skill that finds, installs, and verifies GitHub plugins",
-          "stars": 172,
+          "stars": 183,
           "zhName": "Nagi-ovo/dsh-find-plugins",
           "zhDesc": "帮 DSH 搜索、安装并验证插件的 Skill"
         },
@@ -79,7 +79,7 @@
           "name": "liustack/modlens",
           "url": "https://github.com/liustack/modlens",
           "desc": "The first vision plugin for DSH: paste an image, get structured JSON evidence (OCR, layout, semantics)",
-          "stars": 3962,
+          "stars": 5146,
           "zhName": "liustack/modlens",
           "zhDesc": "全网第一个 DSH 视觉插件:粘贴图片即得结构化 JSON 证据(OCR、版面、语义)"
         },
@@ -314,7 +314,7 @@
           "name": "zhu1090093659/dsh-web",
           "url": "https://github.com/zhu1090093659/dsh-web",
           "desc": "Plugin & skin collection for the DSH Web UI: task board, git graph, right-side panel, remote mobile UI, pet, live token stats, skin center",
-          "stars": 9270,
+          "stars": 10738,
           "zhName": "zhu1090093659/dsh-web",
           "zhDesc": "DSH Web UI 插件与皮肤合集:任务看板、git 图、右侧面板、移动端 UI、宠物、实时 token 统计、皮肤中心"
         },
@@ -338,7 +338,7 @@
           "name": "omdsh-dev/DSH-better-sidebar",
           "url": "https://github.com/omdsh-dev/DSH-better-sidebar",
           "desc": "A complete sidebar workbench: file rendering/editing, terminal, Git, subagents, third-party pages",
-          "stars": 3593,
+          "stars": 5425,
           "zhName": "omdsh-dev/DSH-better-sidebar",
           "zhDesc": "侧边栏完整工作台:文件渲染编辑/终端/Git/子代理,支持三方扩展页面"
         },
@@ -523,7 +523,7 @@
           "name": "anywhere-labs/dsh-desktop",
           "url": "https://github.com/anywhere-labs/dsh-desktop",
           "desc": "A modern desktop experience for the DSH ecosystem",
-          "stars": 32280,
+          "stars": 37294,
           "zhName": "anywhere-labs/dsh-desktop",
           "zhDesc": "为 DSH 生态打造的现代化桌面端体验"
         },
