@@ -229,7 +229,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | 项目 | 说明 | ⭐ |
 | --- | --- | --- |
 | [titanwings/distilly](https://github.com/titanwings/distilly) | Distilly（原同事 Skill）：把一个人的经验、判断与表达方式蒸馏成可复用的 Persona Skill，供 agent 调用 | 26914 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 架构/工作流/时序/数据流/生命周期图:自包含 HTML,带动画与清晰导出 | 61772 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 架构/工作流/时序/数据流/生命周期图:自包含 HTML,带动画与清晰导出 | 104830 |
 | [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | 以 12 本经典工程书为基础的 AI 代码审查:衰减风险诊断、6 种分析模式 | 1474 |
 | [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) | 让编码 agent 具备架构意识:基线优先、证据验证、漂移检查 | 1185 |
 | [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | 设计技能:告别 AI-slop UI,产出可交付的精致前端 | 556 |
@@ -324,7 +324,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 
 > 💡 **PR 24h 内合并秘籍：** 严格按新的 [PR 模板](.github/pull_request_template.md) + [贡献指南](CONTRIBUTING.zh.md) 清单来（双语条目、正确分类、已验证安装、`dsh-plugin` topic）。格式规范的 PR 会自动打 label 并优先评审。若 48 小时内无人评审，欢迎在 PR 里友善地 @`hdjekuue` 或其他维护者。
 
-*本列表持续更新。星标数截止 2026-09-14。*
+*本列表持续更新。星标数截止 2026-12-07。*
 
 ## License
 
