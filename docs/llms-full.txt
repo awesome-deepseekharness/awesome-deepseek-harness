@@ -1561,7 +1561,7 @@ Beautiful, verifiable architecture/workflow/sequence/data-flow/lifecycle diagram
 
 架构/工作流/时序/数据流/生命周期图:自包含 HTML,带动画与清晰导出
 
-Stars (README snapshot): 61772
+Stars (README snapshot): 104830
 
 
 ### hyhmrright/brooks-lint
