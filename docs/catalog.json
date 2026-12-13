@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-13",
-    "zh": "2026-12-13"
+    "en": "2026-12-12",
+    "zh": "2026-12-12"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -948,7 +948,7 @@
           "name": "zhengjy01/dsh-npm",
           "url": "https://github.com/zhengjy01/dsh-npm",
           "desc": "NPM registry management for DSH: query package info, list versions, search packages, and publish/deprecate with optional token injection, plus a web settings panel.",
-          "stars": 0,
+          "stars": 1,
           "zhName": "zhengjy01/dsh-npm",
           "zhDesc": "npm registry 管理：查询包信息、列出全部版本、搜索包，以及带可选 token 注入的 publish / deprecate，附 Web 设置面板。"
         },
@@ -1156,7 +1156,7 @@
           "name": "kadaliao/dsh-bots",
           "url": "https://github.com/kadaliao/dsh-bots",
           "desc": "Grok-style bot teams: hire a ready-made team (one-person company, software squad, content studio, research desk) where each bot has its own persona, model, skills, memory and scheduled tasks; a dispatcher hands the work out as tasks, a board tracks every request, and you can message the team from Feishu/Lark, Telegram, Slack or Discord. Install: `dsh plugin --profile web add @kadaliao/dsh-bots`.",
-          "stars": 10,
+          "stars": 92,
           "zhName": "kadaliao/dsh-bots",
           "zhDesc": "Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。"
         },

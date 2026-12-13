@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-13; Chinese 2026-12-13. Star counts are snapshots, not live data.
+README last commits: English 2026-12-12; Chinese 2026-12-12. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -1228,7 +1228,7 @@ NPM registry management for DSH: query package info, list versions, search packa
 
 npm registry 管理：查询包信息、列出全部版本、搜索包，以及带可选 token 注入的 publish / deprecate，附 Web 设置面板。
 
-Stars (README snapshot): 0
+Stars (README snapshot): 1
 
 
 ### zhengjy01/dsh-backup-migrator
@@ -1514,7 +1514,7 @@ Grok-style bot teams: hire a ready-made team (one-person company, software squad
 
 Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。
 
-Stars (README snapshot): 10
+Stars (README snapshot): 92
 
 
 ### kadaliao/dsh-images
