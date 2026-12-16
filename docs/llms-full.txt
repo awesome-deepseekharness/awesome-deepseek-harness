@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-12; Chinese 2026-12-12. Star counts are snapshots, not live data.
+README last commits: English 2026-12-15; Chinese 2026-12-15. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -609,6 +609,17 @@ Audio-reactive visual background theme powered by audioMotion-analyzer for DSH W
 Stars (README snapshot): 0
 
 
+### leliu/dsh-sidechat-plus
+
+Repository: https://github.com/leliu/dsh-sidechat-plus
+
+Quote side chat messages, trace branches and follow replies in DSH Desktop. Install with `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus`.
+
+在 DSH Desktop 引用侧聊消息、追溯分支并跟踪回信。用 `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus` 安装。
+
+Stars (README snapshot): 0
+
+
 ## TUI & Desktop / TUI 与桌面端
 
 
@@ -711,6 +722,17 @@ Windows WPF 桌面控制台：一键启停 dsh web、手机入口（同一 Wi-Fi
 Stars (README snapshot): 1
 
 
+### KyoMio/dsh-zen-remote
+
+Repository: https://github.com/KyoMio/dsh-zen-remote
+
+Remote access and end-to-end encrypted multi-machine peer mesh for DSH: control sessions from a phone PWA with lock-screen Web Push, share sessions across computers without a public IP; install via `dsh plugin --profile web add dsh-zen-remote`
+
+DSH 远程访问与端到端加密多机对等组网：手机 PWA 远程操控会话，支持锁屏推送；多台电脑无需公网 IP 即可共享会话。安装：`dsh plugin --profile web add dsh-zen-remote`
+
+Stars (README snapshot): 43
+
+
 ## Tools, Workflows & Presets / 工具、工作流与预设
 
 
@@ -740,9 +762,9 @@ Stars (README snapshot): 286
 
 Repository: https://github.com/leoan698-tom/dsh-sessivra
 
-Sessivra: drag DSH sessions into resizable split views, drop native @ references into drafts, and review delegated work before queued follow-ups. Prerelease; Windows / DSH 0.2.1-rc.5. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.26`.
+Sessivra: send messages between DSH sessions and receive linked replies; native @ context references and managed task review within one Host/profile. Prerelease; Node.js 24+. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`.
 
-Sessivra：拖拽 DSH 会话自由分屏、调宽，拖入输入框插入原生 @ 引用；收回子会话产物，验收后继续任务。预发布；Windows / DSH 0.2.1-rc.5。安装：`dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.26`。
+Sessivra：同一 Host/profile 内的 DSH 会话间通信与关联回复，配合原生 @ 上下文引用和受管任务验收。预发布；Node.js 24+。安装：`dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`。
 
 Stars (README snapshot): 1
 

@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-12",
-    "zh": "2026-12-12"
+    "en": "2026-12-15",
+    "zh": "2026-12-15"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 55,
   "firstStarGoal": 100,
-  "total": 183,
+  "total": 185,
   "groups": [
     {
       "id": "MKT",
@@ -485,9 +485,17 @@
           "stars": 0,
           "zhName": "ppy-web/dsh-audio-reactive",
           "zhDesc": "基于 audioMotion-analyzer 的 DSH Web/Desktop 音频响应背景主题，支持流式朗读、音乐面板、语音听写、麦克风、浏览器共享音频与 Windows 本机声音采集，内置 17 套视觉预设与无操作沉浸遮罩；安装：dsh plugin add dsh-audio-reactive"
+        },
+        {
+          "name": "leliu/dsh-sidechat-plus",
+          "url": "https://github.com/leliu/dsh-sidechat-plus",
+          "desc": "Quote side chat messages, trace branches and follow replies in DSH Desktop. Install with `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus`.",
+          "stars": 0,
+          "zhName": "leliu/dsh-sidechat-plus",
+          "zhDesc": "在 DSH Desktop 引用侧聊消息、追溯分支并跟踪回信。用 `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus` 安装。"
         }
       ],
-      "count": 22,
+      "count": 23,
       "prefix": "U5"
     },
     {
@@ -566,9 +574,17 @@
           "stars": 1,
           "zhName": "Jensen-Yao/dsh-plus-plus",
           "zhDesc": "Windows WPF 桌面控制台：一键启停 dsh web、手机入口（同一 Wi-Fi/自定义域名/Tailscale）、防火墙放行、存储位置管理与实时日志，深浅双主题"
+        },
+        {
+          "name": "KyoMio/dsh-zen-remote",
+          "url": "https://github.com/KyoMio/dsh-zen-remote",
+          "desc": "Remote access and end-to-end encrypted multi-machine peer mesh for DSH: control sessions from a phone PWA with lock-screen Web Push, share sessions across computers without a public IP; install via `dsh plugin --profile web add dsh-zen-remote`",
+          "stars": 43,
+          "zhName": "KyoMio/dsh-zen-remote",
+          "zhDesc": "DSH 远程访问与端到端加密多机对等组网：手机 PWA 远程操控会话，支持锁屏推送；多台电脑无需公网 IP 即可共享会话。安装：`dsh plugin --profile web add dsh-zen-remote`"
         }
       ],
-      "count": 9,
+      "count": 10,
       "prefix": "U6"
     },
     {
@@ -595,10 +611,10 @@
         {
           "name": "leoan698-tom/dsh-sessivra",
           "url": "https://github.com/leoan698-tom/dsh-sessivra",
-          "desc": "Sessivra: drag DSH sessions into resizable split views, drop native @ references into drafts, and review delegated work before queued follow-ups. Prerelease; Windows / DSH 0.2.1-rc.5. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.26`.",
+          "desc": "Sessivra: send messages between DSH sessions and receive linked replies; native @ context references and managed task review within one Host/profile. Prerelease; Node.js 24+. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`.",
           "stars": 1,
           "zhName": "leoan698-tom/dsh-sessivra",
-          "zhDesc": "Sessivra：拖拽 DSH 会话自由分屏、调宽，拖入输入框插入原生 @ 引用；收回子会话产物，验收后继续任务。预发布；Windows / DSH 0.2.1-rc.5。安装：`dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.26`。"
+          "zhDesc": "Sessivra：同一 Host/profile 内的 DSH 会话间通信与关联回复，配合原生 @ 上下文引用和受管任务验收。预发布；Node.js 24+。安装：`dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`。"
         },
         {
           "name": "Q00/ouroboros",
