@@ -1,116 +1,104 @@
-# curator-report.md — 2026-12-10 17:06 UTC
+# curator-report.md — 2026-12-16 13:36 UTC
 
 ## Summary
-No PR or Issue event: this is a routine health audit of the list. README.md and README.zh.md are structurally in sync (176 curated rows each, no duplicate `owner/repo`), the store CTA milestone is accurate against live data, and sampled links resolve. One actionable issue surfaced — material star drift on the official repo row and one fast-growing plugin — which this run corrected bilingually.
+No PR or Issue event; ran a general health audit. Both README tables are fully in sync (185 entries each), no duplicate `owner/repo` entries, milestone CTA matches live stars (56 → 100, 44 to go), sampled links resolve, and 4 community learning-site links return live content. One sampled entry has >20% star drift (`12we21/cute-fat-fish-pet`: 1 → 43) plus the official repo rounding (293k → 296k); applied a minimal bilingual patch to both READMEs.
 
 ## Preliminary Checks
-| Check | Result |
-| --- | --- |
-| Event type | None (no `GH_PR`, no `GH_ISSUE`) — general health audit |
-| Bilingual parity | PASS — `README.md` 176 rows vs `README.zh.md` 176 rows, same order/categories |
-| Duplicate `owner/repo` | PASS — no duplicate repo slug detected in either language file |
-| CTA milestone | PASS — CTA says `53 → 100` (47 to go); live `stargazers_count` = 53, remaining = 47 |
-| Star drift sample (8 rows) | 2 material drifts (>20%), 1 minor, 5 within tolerance — see Repo Health |
-| `dsh-plugin` topic (sampled) | PASS — all 8 sampled repos expose `topics` including `dsh-plugin` |
-| License (sampled) | PASS — MIT (or upstream CC0-1.0 for this list itself) present on sampled repos |
-| Link liveness (sampled) | PASS — repo pages + 2 community learning sites returned content |
-
-Author trust: n/a (no PR/issue author in this run).
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Event / Title. | No PR, no Issue (`GH_PR`, `GH_ISSUE` empty) | env |
+| Bilingual parity | PASS — README.md and README.zh.md both have 185 table rows in the same order with the same `owner/repo` links | grep `^\| \[` on both files |
+| Star live-vs-PR | n/a (no PR); sampled 11 repos, 1 >20% drift | `node scripts/curate.mjs gh-read` |
+| dsh-plugin topic | PASS on all 11 sampled repos | `gh-read` `topics` |
+| Files touched | none | — |
+| Milestone CTA | PASS — "56 → 100 stars … 44 to go" in both READMEs matches live `stargazers_count: 56` | `gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` |
+| Duplicate repos | none (185 unique entries) | grep review of both tables |
+| Author trust | n/a — no submission in this event | — |
 
 ## New Project Verification
-No new project was proposed in this event (no PR, no Issue). Nothing to verify; section intentionally empty of claims.
+No new project proposal in this event (no PR/Issue). No web project verification required.
 
 ## Maintainer Review Opinion
 RECOMMEND: Approve — confidence high.
-
-Rationale: This is a low-risk maintenance pass, not a listing decision. The bilingual star refresh is sourced directly from the GitHub API (`stargazers_count`) for each sampled repo, and it fixes two clear stale values — `deepseek-ai/deepseek-harness` (`104.5k` → live `293036`, ≈+180%) and `kadaliao/dsh-bots` (`10` → live `92`, +820%) — plus the trivial `zhengjy01/dsh-npm` `0` → `1`. Structure, parity, CTA math, and topic tags all check out, so there is no reason to block; the only residual caveat is that the audit verified 8 of 176 rows, not the whole table, so a periodic re-run of the star script remains worthwhile. Author trust is n/a for this event.
+Rationale: The list is structurally healthy: README.md and README.zh.md each contain 185 table rows with identical ordering and links, no duplicate repositories, the star milestone CTA (56 → 100, 44 remaining) matches the live API count of 56, and all sampled repositories exist with the `dsh-plugin` topic and valid licenses. Only one sampled entry exceeded the 20% drift threshold (`12we21/cute-fat-fish-pet`, 1 → 43); the official repo display rounded from 293k to 296k (295,901 live), and four community guide URLs (`dshlearn.com`, `deepseekdsh.com`, `dseek.app/cli`, `deepseekagent.io`) all returned live pages. A minimal bilingual patch refreshing those two star values is proposed below; the "star counts as of 2026-12-10" footer was intentionally left unchanged because the remaining rows keep that snapshot. Author trust: n/a (no submission).
 
 ## Auto Labels
-None — no PR or Issue event, so no labels are computed or applied by `scripts/curate.mjs`.
+none — no PR/Issue event; `scripts/curate.mjs` should not apply labels.
 
 ## Repo Health
-**Structure.** 176 EN rows / 176 ZH rows; categories and ordering match; no duplicate repo slugs. All rows sampled carry a live repository and the expected topic.
+Sampled via `node scripts/curate.mjs gh-read repos/<owner>/<repo>`, compared with README ⭐ column (snapshot dated 2026-12-10):
 
-**Star drift sample** (README value vs live `stargazers_count`):
+| Repo | README ⭐ | Live stars | Drift |
+| --- | --- | --- | --- |
+| dsh-market/dsh-market | 14153 | 14894 | +5.2% |
+| liustack/modlens | 5146 | 5185 | +0.8% |
+| anywhere-labs/dsh-desktop | 37294 | 37812 | +1.4% |
+| tt-a1i/archify | 104830 | 111292 | +6.2% |
+| CorsenAI/deepseek-harness-connector | 0 | 0 | 0% (`dsh-plugin` present, MIT) |
+| kadaliao/dsh-bots | 92 | 98 | +6.5% |
+| zhu1090093659/dsh-web | 10738 | 10833 | +0.9% |
+| mimierZBL/dsh-costline | 0 | 0 | 0% (MIT) |
+| 12we21/cute-fat-fish-pet | 1 | 43 | **+4200%** (>20%, patched) |
+| ppy-web/dsh-audio-reactive | 0 | 1 | +1 absolute (minor, AGPL-3.0) |
+| leliu/dsh-sidechat-plus | 0 | 0 | 0% (MIT) |
+| deepseek-ai/deepseek-harness | 293k | 295901 | ~+1% (rounds to 296k, patched) |
 
-| Repo | README | Live | Drift | Verdict |
-| --- | --- | --- | --- | --- |
-| liustack/modlens | 5146 | 5165 | +0.4% | OK |
-| anywhere-labs/dsh-desktop | 37294 | 37519 | +0.6% | OK |
-| omdsh-dev/DSH-better-sidebar | 5425 | 5460 | +0.6% | OK |
-| titanwings/distilly | 26914 | 27106 | +0.7% | OK |
-| CorsenAI/deepseek-harness-connector | 0 | 0 | 0% | OK |
-| zhengjy01/dsh-npm | 0 | 1 | +1 | minor — refreshed |
-| kadaliao/dsh-bots | 10 | 92 | +820% | **material — refreshed** |
-| deepseek-ai/deepseek-harness | 104.5k | 293036 | ≈+180% | **material — refreshed** |
-
-**CTA check.** Live stars = 53; first milestone goal preserved at 100; remaining = `max(100 − 53, 0)` = 47, matching the README text ("47 to go" / "还差 47"). No CTA edit needed.
-
-**Broken links.** Sampled `https://github.com/awesome-deepseekharness/awesome-deepseek-harness`, `https://github.com/liustack/modlens`, `https://dshlearn.com`, `https://deepseekdsh.com/` — all returned live content.
-
-**Topic check.** `dsh-plugin` present in live `topics` for every sampled repo (modlens, dsh-desktop, DSH-better-sidebar, dsh-npm, distilly, deepseek-harness, CorsenAI connector, dsh-bots).
+- Duplicates: none found across the 185 table rows (categories, Core Infrastructure, Learning).
+- Broken links: none in checked sample; all 11 sampled GitHub repos resolve, licenses present. Non-GitHub learning URLs `https://dshlearn.com`, `https://deepseekdsh.com/`, `https://dseek.app/cli`, `https://deepseekagent.io/guides/deepseek-harness` all return live content.
+- Milestone CTA: no stale diff; both languages already show 56 → 100 (44 to go).
+- Note: the bulk snapshot footer "Star counts as of 2026-12-10" remains accurate for unrefreshed rows; a future batch refresh could update all 185 values at once.
 
 ## Proposed Patches
-Applied locally to both language files (not pushed). Unified diff preview:
+Applied locally (both README files; no commit/push):
 
 ```diff
 --- a/README.md
 +++ b/README.md
-@@ -197 +197 @@
--| [zhengjy01/dsh-npm](...) | NPM registry management ... | 0 |
-+| [zhengjy01/dsh-npm](...) | NPM registry management ... | 1 |
-@@ -223 +223 @@
--| [kadaliao/dsh-bots](...) | ... Install: `dsh plugin --profile web add @kadaliao/dsh-bots`. | 10 |
-+| [kadaliao/dsh-bots](...) | ... Install: `dsh plugin --profile web add @kadaliao/dsh-bots`. | 92 |
-@@ -274 +274 @@
--| [deepseek-ai/deepseek-harness](...) | Official repo: Everything is a Plugin | 104.5k |
-+| [deepseek-ai/deepseek-harness](...) | Official repo: Everything is a Plugin | 293k |
-@@ -327 +327 @@
--*This list is continuously updated. Star counts as of 2026-12-07.*
-+*This list is continuously updated. Star counts as of 2026-12-10.*
+@@ -123,7 +123,7 @@
+-| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | A chibi blue-haired maid desktop pet ... | 1 |
++| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | A chibi blue-haired maid desktop pet ... | 43 |
+@@ -273,7 +273,7 @@
+-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Official repo: Everything is a Plugin | 293k |
++| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Official repo: Everything is a Plugin | 296k |
 
 --- a/README.zh.md
 +++ b/README.zh.md
-@@ -197 +197 @@
--| [zhengjy01/dsh-npm](...) | npm registry 管理 ... | 0 |
-+| [zhengjy01/dsh-npm](...) | npm registry 管理 ... | 1 |
-@@ -223 +223 @@
--| [kadaliao/dsh-bots](...) | ... 安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。 | 10 |
-+| [kadaliao/dsh-bots](...) | ... 安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。 | 92 |
-@@ -274 +274 @@
--| [deepseek-ai/deepseek-harness](...) | 官方仓库:Everything is a Plugin | 104.5k |
-+| [deepseek-ai/deepseek-harness](...) | 官方仓库:Everything is a Plugin | 293k |
-@@ -327 +327 @@
--*本列表持续更新。星标数截止 2026-12-07。*
-+*本列表持续更新。星标数截止 2026-12-10。*
+@@ -123,7 +123,7 @@
+-| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | DSH Web UI 的 Q 版蓝发小女仆桌宠 ... | 1 |
++| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | DSH Web UI 的 Q 版蓝发小女仆桌宠 ... | 43 |
+@@ -273,7 +273,7 @@
+-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 官方仓库:Everything is a Plugin | 293k |
++| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 官方仓库:Everything is a Plugin | 296k |
 ```
 
 ## Next Steps
-Human maintainer to review and commit the bilingual star refresh:
-
+For a human maintainer, if the patch should land:
 ```bash
-git diff -- README.md README.zh.md
+git checkout -b chore/curator-star-refresh-2026-12-16
 git add README.md README.zh.md
-git commit -m "chore(health): refresh drifted star counts (official repo, dsh-bots, dsh-npm)"
-git push
+git commit -m "chore: refresh sampled star counts"
+gh pr create --title "chore: refresh sampled star counts" --body "Automated curator health audit patch (cute-fat-fish-pet 1→43, deepseek-harness 293k→296k)."
 ```
-
-Optional: schedule/verify that `node scripts/update-repo-stars.mjs` refreshes abbreviated core rows (e.g. `104.5k`) and recently-added low-star rows, since both drifted past the tolerance band before this pass.
+Otherwise, no comment/label actions are needed for this event.
 
 ## Sources
-- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` (live `stargazers_count` = 53, topics, license CC0-1.0)
-- `node scripts/curate.mjs gh-read repos/liustack/modlens` (5165)
-- `node scripts/curate.mjs gh-read repos/anywhere-labs/dsh-desktop` (37519)
-- `node scripts/curate.mjs gh-read repos/omdsh-dev/DSH-better-sidebar` (5460)
-- `node scripts/curate.mjs gh-read repos/zhengjy01/dsh-npm` (1)
-- `node scripts/curate.mjs gh-read repos/titanwings/distilly` (27106)
-- `node scripts/curate.mjs gh-read repos/deepseek-ai/deepseek-harness` (293036)
-- `node scripts/curate.mjs gh-read repos/CorsenAI/deepseek-harness-connector` (0)
-- `node scripts/curate.mjs gh-read repos/kadaliao/dsh-bots` (92)
-- Local files: `README.md`, `README.zh.md`
-- `webfetch https://github.com/awesome-deepseekharness/awesome-deepseek-harness`
-- `webfetch https://github.com/liustack/modlens`
+- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness`
+- `node scripts/curate.mjs gh-read repos/dsh-market/dsh-market`
+- `node scripts/curate.mjs gh-read repos/liustack/modlens`
+- `node scripts/curate.mjs gh-read repos/anywhere-labs/dsh-desktop`
+- `node scripts/curate.mjs gh-read repos/tt-a1i/archify`
+- `node scripts/curate.mjs gh-read repos/CorsenAI/deepseek-harness-connector`
+- `node scripts/curate.mjs gh-read repos/kadaliao/dsh-bots`
+- `node scripts/curate.mjs gh-read repos/zhu1090093659/dsh-web`
+- `node scripts/curate.mjs gh-read repos/mimierZBL/dsh-costline`
+- `node scripts/curate.mjs gh-read repos/12we21/cute-fat-fish-pet`
+- `node scripts/curate.mjs gh-read repos/ppy-web/dsh-audio-reactive`
+- `node scripts/curate.mjs gh-read repos/leliu/dsh-sidechat-plus`
+- `node scripts/curate.mjs gh-read repos/deepseek-ai/deepseek-harness`
+- local `README.md`, `README.zh.md` (read + grep)
 - `webfetch https://dshlearn.com`
 - `webfetch https://deepseekdsh.com/`
+- `webfetch https://dseek.app/cli`
+- `webfetch https://deepseekagent.io/guides/deepseek-harness`
 
 <sub>model: opencode/deepseek-v4.1-flash-free</sub>
