@@ -144,6 +144,7 @@ The hottest category — giving text-only models "eyes."
 | [ChisaAlter/WhaleIsle](https://github.com/ChisaAlter/WhaleIsle) | Electron desktop shell for the DSH web UI, with themes & backgrounds | 200 |
 | [Ruler4396/dsh-launcher](https://github.com/Ruler4396/dsh-launcher) | Lightweight Windows launcher: silent autostart + WebView2 window | 206 |
 | [Jensen-Yao/dsh-plus-plus](https://github.com/Jensen-Yao/dsh-plus-plus) | Windows WPF desktop console for `dsh web`: one-click start/stop, phone URL over Wi-Fi/domain/Tailscale, firewall rule, storage locations, live logs, dark/light themes | 1 |
+| [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | Remote access and end-to-end encrypted multi-machine peer mesh for DSH: control sessions from a phone PWA with lock-screen Web Push, share sessions across computers without a public IP; install via `dsh plugin --profile web add dsh-zen-remote` | 43 |
 
 ### 🧩 Tools, Workflows & Presets
 
