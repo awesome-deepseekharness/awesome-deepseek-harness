@@ -130,6 +130,7 @@ The hottest category — giving text-only models "eyes."
 | [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) | Your macOS Photos library on a night globe that zooms to street level: glowing footprints, trips drawn as flight arcs you can replay as a story, on this day in your photos, and a model that can search your photos and move the map. Read-only. Install: `dsh plugin --profile web add @kadaliao/dsh-atlas`. | 0 |
 | [ppy-web/dsh-audio-reactive](https://github.com/ppy-web/dsh-audio-reactive) | Audio-reactive visual background theme powered by audioMotion-analyzer for DSH Web & Desktop (streaming TTS, music panel, dictation, microphone, browser audio sharing & Windows loopback), with 17 presets and idle immersive overlay; installable via dsh plugin add dsh-audio-reactive | 0 |
 | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | Quote side chat messages, trace branches and follow replies in DSH Desktop. Install with `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus`. | 0 |
+| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Find interactive projects in DSH chat, try them in the sidebar and draft an attributed remix prompt. `dsh plugin --profile web add @beacon-ai-labs/dsh-explore` | 1 |
 
 ### 🖥️ TUI & Desktop
 
