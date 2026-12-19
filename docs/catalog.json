@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-17",
-    "zh": "2026-12-17"
+    "en": "2026-12-18",
+    "zh": "2026-12-18"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 58,
   "firstStarGoal": 100,
-  "total": 185,
+  "total": 188,
   "groups": [
     {
       "id": "MKT",
@@ -300,9 +300,17 @@
           "stars": 32,
           "zhName": "gezi-wen/sage-mem",
           "zhDesc": "跨会话记忆：每条记忆是一个本地 Markdown 文件，只把命中的段落注入上下文；类型化记忆 + 自定义 tags，可通过 `dsh plugin add sage-mem` 安装"
+        },
+        {
+          "name": "wobuxcm/dsh-incognito",
+          "url": "https://github.com/wobuxcm/dsh-incognito",
+          "desc": "Per-session incognito mode: independent memory in/out switches (blocks AgentMemory injection & reporting), header toggle UI, visibility isolation and live burn-after-read",
+          "stars": 0,
+          "zhName": "wobuxcm/dsh-incognito",
+          "zhDesc": "按会话无痕模式：记忆带入/写入双开关独立控制（阻断 AgentMemory 注入与上报）、顶栏一键开关、可见性隔离与实时阅后即焚"
         }
       ],
-      "count": 16,
+      "count": 17,
       "prefix": "U4"
     },
     {
@@ -442,7 +450,7 @@
           "name": "12we21/cute-fat-fish-pet",
           "url": "https://github.com/12we21/cute-fat-fish-pet",
           "desc": "A chibi blue-haired maid desktop pet for the DSH Web UI with 106 hand-drawn transparent animations, desktop wandering, chat through local Ollama or the DSH online models, and optional screen watching (installable via `dsh plugin add github:12we21/cute-fat-fish-pet#path:/src`)",
-          "stars": 1,
+          "stars": 43,
           "zhName": "12we21/cute-fat-fish-pet",
           "zhDesc": "DSH Web UI 的 Q 版蓝发小女仆桌宠：106 个手绘透明动画、桌面漫步、本地 Ollama 或 DSH 在线模型陪聊，可选看屏幕吐槽（`dsh plugin add github:12we21/cute-fat-fish-pet#path:/src` 即装）"
         },
@@ -493,9 +501,17 @@
           "stars": 0,
           "zhName": "leliu/dsh-sidechat-plus",
           "zhDesc": "在 DSH Desktop 引用侧聊消息、追溯分支并跟踪回信。用 `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus` 安装。"
+        },
+        {
+          "name": "beacon-ai-labs/dsh-explore",
+          "url": "https://github.com/beacon-ai-labs/dsh-explore",
+          "desc": "Find interactive projects in DSH chat, try them in the sidebar and draft an attributed remix prompt. `dsh plugin --profile web add @beacon-ai-labs/dsh-explore`",
+          "stars": 1,
+          "zhName": "beacon-ai-labs/dsh-explore",
+          "zhDesc": "在 DSH 对话中搜索互动作品，在侧边栏试玩，并起草保留原作者署名的改编提示词。 `dsh plugin --profile web add @beacon-ai-labs/dsh-explore`"
         }
       ],
-      "count": 23,
+      "count": 24,
       "prefix": "U5"
     },
     {
@@ -611,10 +627,10 @@
         {
           "name": "leoan698-tom/dsh-sessivra",
           "url": "https://github.com/leoan698-tom/dsh-sessivra",
-          "desc": "Sessivra: send messages between DSH sessions and receive linked replies; native @ context references and managed task review within one Host/profile. Prerelease; Node.js 24+. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`.",
-          "stars": 1,
+          "desc": "Sessivra: within one Host/profile, send messages between DSH sessions and receive linked replies, with native @ context references and managed task review. Prerelease; Node.js 24+. Install with DSH stopped: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`, then start DSH.",
+          "stars": 4,
           "zhName": "leoan698-tom/dsh-sessivra",
-          "zhDesc": "Sessivra：同一 Host/profile 内的 DSH 会话间通信与关联回复，配合原生 @ 上下文引用和受管任务验收。预发布；Node.js 24+。安装：`dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`。"
+          "zhDesc": "Sessivra：同一 Host/profile 内的 DSH 会话间通信与关联回复，配合原生 @ 上下文引用和受管任务验收。预发布；Node.js 24+。安装前先退出 DSH，再执行 `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`，完成后启动 DSH。"
         },
         {
           "name": "Q00/ouroboros",
@@ -1191,9 +1207,17 @@
           "stars": 0,
           "zhName": "mimierZBL/dsh-costline",
           "zhDesc": "显示整轮 token 用量、DeepSeek 估算费用和本地会话总账；安装：`dsh plugin --profile web add @mimier/dsh-costline@0.1.0`。"
+        },
+        {
+          "name": "omagents/omagents",
+          "url": "https://github.com/omagents/omagents",
+          "desc": "DSH Host + Web Client bundle: 34 skills, MCP search fallback and developer integrations, deep research, Python environments, and native background subagents with a durable Job Board and reconnectable Web UI. Install: `dsh plugin --profile web add @omagents/omagents-dsh` (npm: `@omagents/omagents-dsh`).",
+          "stars": 329,
+          "zhName": "omagents/omagents",
+          "zhDesc": "DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工具集成、深度研究、Python 环境，以及带持久化 Job Board 和可重连 Web 界面的原生后台子代理。安装：`dsh plugin --profile web add @omagents/omagents-dsh`（npm：`@omagents/omagents-dsh`）。"
         }
       ],
-      "count": 75,
+      "count": 76,
       "prefix": "U7"
     },
     {
