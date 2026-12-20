@@ -230,6 +230,7 @@ The hottest category — giving text-only models "eyes."
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | Whole-turn token usage, estimated DeepSeek cost, and a local session ledger for DSH; install with `dsh plugin --profile web add @mimier/dsh-costline@0.1.0`. | 0 |
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host + Web Client bundle: 34 skills, MCP search fallback and developer integrations, deep research, Python environments, and native background subagents with a durable Job Board and reconnectable Web UI. Install: `dsh plugin --profile web add @omagents/omagents-dsh` (npm: `@omagents/omagents-dsh`). | 329 |
 | [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | Connects DSH to the BulkPublish MCP server so the model can draft, schedule, publish and analyse social media posts, manage media, and handle inbox conversations and comments across 15 social platforms. Install: `dsh plugin --profile web add dsh-plugin-bulkpublish` (npm: `dsh-plugin-bulkpublish`). | 0 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | Multi-model OpenAI- & Anthropic-compatible LLM provider & token pricing plugin for DSH (226+ models via one API key; `dsh.bundle.patch` -> `cordis.patch.yml`, MIT). Install: `dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`. | 0 |
 
 ### 📚 Skills
 
