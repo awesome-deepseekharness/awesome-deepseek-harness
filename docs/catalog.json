@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-20",
-    "zh": "2026-12-20"
+    "en": "2026-12-21",
+    "zh": "2026-12-21"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 59,
   "firstStarGoal": 100,
-  "total": 188,
+  "total": 192,
   "groups": [
     {
       "id": "MKT",
@@ -163,9 +163,17 @@
           "stars": 0,
           "zhName": "CorsenAI/deepseek-harness-connector",
           "zhDesc": "Chrome 扩展 + 本地 companion 插件：让一个精确的 DSH 会话只读取和操作你明确附加的 Chrome 标签页（在你自己已登录的配置文件里）——21 个浏览器动作，敏感字段在页面内先脱敏，仅走 127.0.0.1；通过 `dsh plugin --profile web add` 从 Release tarball 安装"
+        },
+        {
+          "name": "tubeagentkit/dsh-getyoutubetranscript",
+          "url": "https://github.com/tubeagentkit/dsh-getyoutubetranscript",
+          "desc": "Config-only plugin that mounts the hosted GetYouTubeTranscript MCP server: YouTube transcripts in any caption language, YouTube search, channels and playlists (API key required). Install: `dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript`",
+          "stars": 0,
+          "zhName": "tubeagentkit/dsh-getyoutubetranscript",
+          "zhDesc": "纯配置插件，挂载托管的 GetYouTubeTranscript MCP 服务：获取任意字幕语言的 YouTube 字幕文本、YouTube 搜索、频道与播放列表（需 API Key）。安装：`dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript`"
         }
       ],
-      "count": 5,
+      "count": 6,
       "prefix": "U3"
     },
     {
@@ -1215,9 +1223,17 @@
           "stars": 329,
           "zhName": "omagents/omagents",
           "zhDesc": "DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工具集成、深度研究、Python 环境，以及带持久化 Job Board 和可重连 Web 界面的原生后台子代理。安装：`dsh plugin --profile web add @omagents/omagents-dsh`（npm：`@omagents/omagents-dsh`）。"
+        },
+        {
+          "name": "bulkpublish/dsh-plugin-bulkpublish",
+          "url": "https://github.com/bulkpublish/dsh-plugin-bulkpublish",
+          "desc": "Connects DSH to the BulkPublish MCP server so the model can draft, schedule, publish and analyse social media posts, manage media, and handle inbox conversations and comments across 15 social platforms. Install: `dsh plugin --profile web add dsh-plugin-bulkpublish` (npm: `dsh-plugin-bulkpublish`).",
+          "stars": 0,
+          "zhName": "bulkpublish/dsh-plugin-bulkpublish",
+          "zhDesc": "将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。"
         }
       ],
-      "count": 76,
+      "count": 77,
       "prefix": "U7"
     },
     {
@@ -1368,9 +1384,17 @@
           "stars": 0,
           "zhName": "kysr04/dsh-pitfall-memory",
           "zhDesc": "面向 DSH 的错题本技能：每次重复出现的失败沉淀成一条 Markdown 条目，最关键的是「检测信号」——三秒内怎么认出又撞上同一堵墙——以及脱离它的命令；同类任务开工前先检索。安装到 `.dsh/skills/dsh-pitfall-memory`"
+        },
+        {
+          "name": "PerryLink/dsh-industry-research",
+          "url": "https://github.com/PerryLink/dsh-industry-research",
+          "desc": "Industry and company research domain pack for dsh: methodology skills, industry-chain mapping, public-source policy/news tracking, company research cards and auditable research reports; research only, not investment advice. Install: `dsh plugin --profile web add dsh-industry-research@0.3.41`.",
+          "stars": 231,
+          "zhName": "PerryLink/dsh-industry-research",
+          "zhDesc": "dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。"
         }
       ],
-      "count": 18,
+      "count": 19,
       "prefix": "U8"
     },
     {
@@ -1619,9 +1643,17 @@
           "stars": null,
           "zhName": "DeepSeekDSH",
           "zhDesc": "dsh 社区学习站：安装与排错教程、插件与 MCP 指南、供应商配置与版本跟踪，中英双语（社区）"
+        },
+        {
+          "name": "goo-yyh/deepseek-harness-docs",
+          "url": "https://github.com/goo-yyh/deepseek-harness-docs",
+          "desc": "[Unofficial DSH reference](https://www.deepseek-harness-docs.com/en/start) with full-text search and links to the same topic across 13 languages.",
+          "stars": 0,
+          "zhName": "goo-yyh/deepseek-harness-docs",
+          "zhDesc": "[非官方 DSH 文档站](https://www.deepseek-harness-docs.com/start)，提供全文检索，可在 13 种语言之间切换查看同一主题。"
         }
       ],
-      "count": 10,
+      "count": 11,
       "prefix": "U11"
     }
   ]

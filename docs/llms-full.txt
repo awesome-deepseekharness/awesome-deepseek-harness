@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-20; Chinese 2026-12-20. Star counts are snapshots, not live data.
+README last commits: English 2026-12-21; Chinese 2026-12-21. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -181,6 +181,17 @@ Repository: https://github.com/CorsenAI/deepseek-harness-connector
 Chrome extension + local companion plugin: one exact DSH session reads and acts only in the Chrome tabs you explicitly attach, in your own signed-in profile — 21 browser actions, secrets masked in the page, loopback only; installable via `dsh plugin --profile web add` from the release tarball
 
 Chrome 扩展 + 本地 companion 插件：让一个精确的 DSH 会话只读取和操作你明确附加的 Chrome 标签页（在你自己已登录的配置文件里）——21 个浏览器动作，敏感字段在页面内先脱敏，仅走 127.0.0.1；通过 `dsh plugin --profile web add` 从 Release tarball 安装
+
+Stars (README snapshot): 0
+
+
+### tubeagentkit/dsh-getyoutubetranscript
+
+Repository: https://github.com/tubeagentkit/dsh-getyoutubetranscript
+
+Config-only plugin that mounts the hosted GetYouTubeTranscript MCP server: YouTube transcripts in any caption language, YouTube search, channels and playlists (API key required). Install: `dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript`
+
+纯配置插件，挂载托管的 GetYouTubeTranscript MCP 服务：获取任意字幕语言的 YouTube 字幕文本、YouTube 搜索、频道与播放列表（需 API Key）。安装：`dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript`
 
 Stars (README snapshot): 0
 
@@ -1594,6 +1605,17 @@ DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工�
 Stars (README snapshot): 329
 
 
+### bulkpublish/dsh-plugin-bulkpublish
+
+Repository: https://github.com/bulkpublish/dsh-plugin-bulkpublish
+
+Connects DSH to the BulkPublish MCP server so the model can draft, schedule, publish and analyse social media posts, manage media, and handle inbox conversations and comments across 15 social platforms. Install: `dsh plugin --profile web add dsh-plugin-bulkpublish` (npm: `dsh-plugin-bulkpublish`).
+
+将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。
+
+Stars (README snapshot): 0
+
+
 ## Skills / Skills 与技能包
 
 
@@ -1793,6 +1815,17 @@ Mistake ledger skill for DSH: a repeat failure becomes a Markdown entry whose ke
 面向 DSH 的错题本技能：每次重复出现的失败沉淀成一条 Markdown 条目，最关键的是「检测信号」——三秒内怎么认出又撞上同一堵墙——以及脱离它的命令；同类任务开工前先检索。安装到 `.dsh/skills/dsh-pitfall-memory`
 
 Stars (README snapshot): 0
+
+
+### PerryLink/dsh-industry-research
+
+Repository: https://github.com/PerryLink/dsh-industry-research
+
+Industry and company research domain pack for dsh: methodology skills, industry-chain mapping, public-source policy/news tracking, company research cards and auditable research reports; research only, not investment advice. Install: `dsh plugin --profile web add dsh-industry-research@0.3.41`.
+
+dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。
+
+Stars (README snapshot): 231
 
 
 ## Apps & Runtimes Built on DSH / 集成 DSH 的应用与运行时
@@ -2110,6 +2143,17 @@ dsh community learning site: install and troubleshooting tutorials, plugin and M
 dsh 社区学习站：安装与排错教程、插件与 MCP 指南、供应商配置与版本跟踪，中英双语（社区）
 
 Stars (README snapshot): unknown
+
+
+### goo-yyh/deepseek-harness-docs
+
+Repository: https://github.com/goo-yyh/deepseek-harness-docs
+
+[Unofficial DSH reference](https://www.deepseek-harness-docs.com/en/start) with full-text search and links to the same topic across 13 languages.
+
+[非官方 DSH 文档站](https://www.deepseek-harness-docs.com/start)，提供全文检索，可在 13 种语言之间切换查看同一主题。
+
+Stars (README snapshot): 0
 
 
 ## Common questions
