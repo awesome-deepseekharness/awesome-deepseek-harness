@@ -178,6 +178,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [Francis-Xavier-code/dsh-balance-plugin](https://github.com/Francis-Xavier-code/dsh-balance-plugin) | DeepSeek 余额监控与用量统计 + 官方充值入口 | 61 |
 | [Cassius0924/dsh-usage-dashboard](https://github.com/Cassius0924/dsh-usage-dashboard) | DeepSeek 额度与用量仪表盘 | 9 |
 | [dustinmoon78/dsh-usage-stats](https://github.com/dustinmoon78/dsh-usage-stats) | DSH 用量统计：聚合会话 token 用量（总览/按模型/按天）+ 单价费用估算 + 设置页展示 | 0 |
+| [SamuelChung2010/dsh-better-github](https://github.com/SamuelChung2010/dsh-better-github) | 复用本机 gh 登录，把 GitHub Issue 引入 DSH 会话草稿，在侧栏查看 PR 差异和 CI 状态。 `dsh plugin --profile desktop add dsh-better-github@0.3.0` | 1 |
 | [null5069/dsh-better-stats](https://github.com/null5069/dsh-better-stats) | DSH Web 输入框增强统计条：官方 CNY 计价（峰谷时段、分模型）、实时结算、LLM/工具实时计时、余额直连、预算预警 | 1 |
 | [WinnieJQ/dsh-conversation-cost](https://github.com/WinnieJQ/dsh-conversation-cost) | 会话标题栏的按对话费用徽章：按官方峰谷单价逐步计价，悬停卡片实时显示 ¥/$ 与 token 明细；`dsh plugin --profile web add dsh-conversation-cost` 安装 | 0 |
 | [devacc8/dsh-billing-badge](https://github.com/devacc8/dsh-billing-badge) | 输入框统计行里、原生缓存命中读数之后的计费时段与账户余额：高峰/非高峰圆点与切换倒计时，点击展开面板，按接口返回的货币拆分总额、赠送与充值；`dsh plugin --profile web add dsh-billing-badge` | 0 |
