@@ -81,6 +81,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [Lum1104/dsh-browser](https://github.com/Lum1104/dsh-browser) | Chrome 侧边栏扩展,让 DSH 直接操控浏览器——无需视觉能力 | 648 |
 | [taxueseek/argo](https://github.com/taxueseek/argo) | 为 agent 打造的搜索工具:中/英/学术/代码/购物/金融/新闻/百科 | 123 |
 | [CorsenAI/deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) | Chrome 扩展 + 本地 companion 插件：让一个精确的 DSH 会话只读取和操作你明确附加的 Chrome 标签页（在你自己已登录的配置文件里）——21 个浏览器动作，敏感字段在页面内先脱敏，仅走 127.0.0.1；通过 `dsh plugin --profile web add` 从 Release tarball 安装 | 0 |
+| [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) | 纯配置插件，挂载托管的 GetYouTubeTranscript MCP 服务：获取任意字幕语言的 YouTube 字幕文本、YouTube 搜索、频道与播放列表（需 API Key）。安装：`dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript` | 0 |
 
 ### 🧠 记忆插件
 

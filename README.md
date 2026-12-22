@@ -81,6 +81,7 @@ The hottest category — giving text-only models "eyes."
 | [Lum1104/dsh-browser](https://github.com/Lum1104/dsh-browser) | Chrome sidebar extension that lets DSH operate your browser directly — no vision required | 648 |
 | [taxueseek/argo](https://github.com/taxueseek/argo) | Agent search tool: Chinese/English/academic/code/shopping/finance/news/encyclopedia | 123 |
 | [CorsenAI/deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) | Chrome extension + local companion plugin: one exact DSH session reads and acts only in the Chrome tabs you explicitly attach, in your own signed-in profile — 21 browser actions, secrets masked in the page, loopback only; installable via `dsh plugin --profile web add` from the release tarball | 0 |
+| [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) | Config-only plugin that mounts the hosted GetYouTubeTranscript MCP server: YouTube transcripts in any caption language, YouTube search, channels and playlists (API key required). Install: `dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript` | 0 |
 
 ### 🧠 Memory
 
