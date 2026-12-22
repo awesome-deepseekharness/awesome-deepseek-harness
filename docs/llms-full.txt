@@ -1616,6 +1616,17 @@ Connects DSH to the BulkPublish MCP server so the model can draft, schedule, pub
 Stars (README snapshot): 0
 
 
+### BullModel/dsh-plugin-bullmodel
+
+Repository: https://github.com/BullModel/dsh-plugin-bullmodel
+
+Multi-model OpenAI- & Anthropic-compatible LLM provider & token pricing plugin for DSH (226+ models via one API key; `dsh.bundle.patch` -> `cordis.patch.yml`, MIT). Install: `dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`.
+
+多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。
+
+Stars (README snapshot): 0
+
+
 ## Skills / Skills 与技能包
 
 

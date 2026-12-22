@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 59,
   "firstStarGoal": 100,
-  "total": 192,
+  "total": 193,
   "groups": [
     {
       "id": "MKT",
@@ -1231,9 +1231,17 @@
           "stars": 0,
           "zhName": "bulkpublish/dsh-plugin-bulkpublish",
           "zhDesc": "将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。"
+        },
+        {
+          "name": "BullModel/dsh-plugin-bullmodel",
+          "url": "https://github.com/BullModel/dsh-plugin-bullmodel",
+          "desc": "Multi-model OpenAI- & Anthropic-compatible LLM provider & token pricing plugin for DSH (226+ models via one API key; `dsh.bundle.patch` -> `cordis.patch.yml`, MIT). Install: `dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`.",
+          "stars": 0,
+          "zhName": "BullModel/dsh-plugin-bullmodel",
+          "zhDesc": "多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。"
         }
       ],
-      "count": 77,
+      "count": 78,
       "prefix": "U7"
     },
     {
