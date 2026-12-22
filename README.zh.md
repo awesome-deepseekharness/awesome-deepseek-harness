@@ -230,6 +230,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | 显示整轮 token 用量、DeepSeek 估算费用和本地会话总账；安装：`dsh plugin --profile web add @mimier/dsh-costline@0.1.0`。 | 0 |
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工具集成、深度研究、Python 环境，以及带持久化 Job Board 和可重连 Web 界面的原生后台子代理。安装：`dsh plugin --profile web add @omagents/omagents-dsh`（npm：`@omagents/omagents-dsh`）。 | 329 |
 | [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | 将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。 | 0 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。 | 0 |
 
 ### 📚 Skills 与技能包
 
