@@ -160,3 +160,4 @@ Row: | [my/repo](https://github.com/my/repo) | my cool plugin |  |
 - Prefer repos with the [`dsh-plugin`](https://github.com/topics/dsh-plugin) topic
 - Star `0` is fine at submission — we encourage early-stage projects (early listing = early exposure)
 - Need help? Friendly @`hdjekuue` or other maintainers in the PR, or ask in [Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions)
+<!-- diagnostic no-op marker for spam-guard startup check -->
