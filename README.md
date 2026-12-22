@@ -229,6 +229,7 @@ The hottest category — giving text-only models "eyes."
 | [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) | A `generate_image` tool backed by your provider's image model: pictures show in the conversation, an Images panel collects them as a gallery, every picture shows what it cost, and it can edit from reference images or assemble looping GIFs. Install: `dsh plugin --profile web add @kadaliao/dsh-images`. | 0 |
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | Whole-turn token usage, estimated DeepSeek cost, and a local session ledger for DSH; install with `dsh plugin --profile web add @mimier/dsh-costline@0.1.0`. | 0 |
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host + Web Client bundle: 34 skills, MCP search fallback and developer integrations, deep research, Python environments, and native background subagents with a durable Job Board and reconnectable Web UI. Install: `dsh plugin --profile web add @omagents/omagents-dsh` (npm: `@omagents/omagents-dsh`). | 329 |
+| [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | Connects DSH to the BulkPublish MCP server so the model can draft, schedule, publish and analyse social media posts, manage media, and handle inbox conversations and comments across 15 social platforms. Install: `dsh plugin --profile web add dsh-plugin-bulkpublish` (npm: `dsh-plugin-bulkpublish`). | 0 |
 
 ### 📚 Skills
 
