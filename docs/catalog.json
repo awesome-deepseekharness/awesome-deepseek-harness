@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 59,
   "firstStarGoal": 100,
-  "total": 196,
+  "total": 199,
   "groups": [
     {
       "id": "MKT",
@@ -1249,6 +1249,22 @@
           "zhDesc": "多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。"
         },
         {
+          "name": "12lai12/dsh-doc-write-gate",
+          "url": "https://github.com/12lai12/dsh-doc-write-gate",
+          "desc": "Write gate for long-lived docs: enforces a per-file format contract on write/edit/apply_patch inside the DSH tool pipeline; non-conforming structural additions are rejected atomically with error codes and fix hints; relaxations are human-only via the bundled panel. Install: `dsh plugin add dsh-doc-write-gate` (npm: `dsh-doc-write-gate`, MIT, DSH >=0.3.0-rc.1 <0.5.0-0).",
+          "stars": 0,
+          "zhName": "12lai12/dsh-doc-write-gate",
+          "zhDesc": "跨会话长期维护文档的写入闸：按文档声明的格式契约验收工具管道内 write/edit/apply_patch，不合格的结构新增原子拒绝并给出错误码与改法；解绑与放宽只在人侧面板。安装：`dsh plugin add dsh-doc-write-gate`（npm: `dsh-doc-write-gate`，MIT，DSH >=0.3.0-rc.1 <0.5.0-0）。"
+        },
+        {
+          "name": "12lai12/dsh-bulk-session-delete",
+          "url": "https://github.com/12lai12/dsh-bulk-session-delete",
+          "desc": "True session deletion for DSH desktop on Windows: single or bulk delete lands in the system Recycle Bin with one-click restore; child sessions cascade and running sessions stay protected. Install: `dsh plugin add dsh-bulk-session-delete` (npm: `dsh-bulk-session-delete`, MIT, DSH >=0.3.0-rc.2).",
+          "stars": 0,
+          "zhName": "12lai12/dsh-bulk-session-delete",
+          "zhDesc": "DSH 桌面端（Windows）会话真删除：单删/批删落系统回收站一键还原，子会话级联、运行中保护。安装：`dsh plugin add dsh-bulk-session-delete`（npm: `dsh-bulk-session-delete`，MIT，DSH >=0.3.0-rc.2）。"
+        },
+        {
           "name": "wayblink/kanbanplus",
           "url": "https://github.com/wayblink/kanbanplus",
           "desc": "Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh`",
@@ -1265,7 +1281,7 @@
           "zhDesc": "为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。"
         }
       ],
-      "count": 81,
+      "count": 83,
       "prefix": "U7"
     },
     {
@@ -1424,9 +1440,17 @@
           "stars": 231,
           "zhName": "PerryLink/dsh-industry-research",
           "zhDesc": "dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。"
+        },
+        {
+          "name": "12lai12/dsh-plugin-doc-work",
+          "url": "https://github.com/12lai12/dsh-plugin-doc-work",
+          "desc": "One-click DSH installer for the doc-work office-document skill (Word/PPT/Excel/PDF): template filling, conversion, batch edits and deliverable checks; MS Office and WPS both measured on Windows. Install: `dsh plugin add dsh-plugin-doc-work` (npm: `dsh-plugin-doc-work`, MIT).",
+          "stars": 0,
+          "zhName": "12lai12/dsh-plugin-doc-work",
+          "zhDesc": "doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。安装：`dsh plugin add dsh-plugin-doc-work`（npm: `dsh-plugin-doc-work`，MIT）。"
         }
       ],
-      "count": 19,
+      "count": 20,
       "prefix": "U8"
     },
     {
