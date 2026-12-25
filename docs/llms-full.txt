@@ -1649,6 +1649,17 @@ Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model 
 Stars (README snapshot): 0
 
 
+### sinogate-hq/dsh-plugin-shenkongdu
+
+Repository: https://github.com/sinogate-hq/dsh-plugin-shenkongdu
+
+Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate images, and compare models. Install: `dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu` (npm: `@sinogate/dsh-plugin-shenkongdu`).
+
+为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。
+
+Stars (README snapshot): 3
+
+
 ## Skills / Skills 与技能包
 
 
