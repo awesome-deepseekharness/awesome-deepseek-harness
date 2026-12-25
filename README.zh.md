@@ -232,6 +232,8 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工具集成、深度研究、Python 环境，以及带持久化 Job Board 和可重连 Web 界面的原生后台子代理。安装：`dsh plugin --profile web add @omagents/omagents-dsh`（npm：`@omagents/omagents-dsh`）。 | 329 |
 | [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | 将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。 | 0 |
 | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。 | 0 |
+| [12lai12/dsh-doc-write-gate](https://github.com/12lai12/dsh-doc-write-gate) | 跨会话长期维护文档的写入闸：按文档声明的格式契约验收工具管道内 write/edit/apply_patch，不合格的结构新增原子拒绝并给出错误码与改法；解绑与放宽只在人侧面板。安装：`dsh plugin add dsh-doc-write-gate`（npm: `dsh-doc-write-gate`，MIT，DSH >=0.3.0-rc.1 <0.5.0-0）。 | 0 |
+| [12lai12/dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) | DSH 桌面端（Windows）会话真删除：单删/批删落系统回收站一键还原，子会话级联、运行中保护。安装：`dsh plugin add dsh-bulk-session-delete`（npm: `dsh-bulk-session-delete`，MIT，DSH >=0.3.0-rc.2）。 | 0 |
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | 人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 
 ### 📚 Skills 与技能包
@@ -257,6 +259,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [zabuxie/vc-voice-train-skill](https://github.com/zabuxie/vc-voice-train-skill) | RVC 音色训练技能：数据集体检、修复 RVC 20240604 归一化缺陷（静默输出宽带噪声）、客观音质验收（平坦度/谐波/频段）、40k/32k 全流程、云 GPU 训练 SOP | 10 |
 | [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | 面向 DSH 的错题本技能：每次重复出现的失败沉淀成一条 Markdown 条目，最关键的是「检测信号」——三秒内怎么认出又撞上同一堵墙——以及脱离它的命令；同类任务开工前先检索。安装到 `.dsh/skills/dsh-pitfall-memory` | 0 |
 | [PerryLink/dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。 | 231 |
+| [12lai12/dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) | doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。安装：`dsh plugin add dsh-plugin-doc-work`（npm: `dsh-plugin-doc-work`，MIT）。 | 0 |
 
 ### 🚀 集成 DSH 的应用与运行时
 
