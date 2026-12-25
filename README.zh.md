@@ -236,6 +236,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [12lai12/dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) | DSH 桌面端（Windows）会话真删除：单删/批删落系统回收站一键还原，子会话级联、运行中保护。安装：`dsh plugin add dsh-bulk-session-delete`（npm: `dsh-bulk-session-delete`，MIT，DSH >=0.3.0-rc.2）。 | 0 |
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | 人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。 | 3 |
+| [ShBxy/dsh-mails-dev](https://github.com/ShBxy/dsh-mails-dev) | 为 DSH 增加五个仅宿主侧的 mails.dev 邮件工具，用于发信、搜索和读取收件箱以及等待验证码。安装：`dsh plugin --profile web add github:ShBxy/dsh-mails-dev`（v0.2.0，MIT）。 | 0 |
 
 ### 📚 Skills 与技能包
 

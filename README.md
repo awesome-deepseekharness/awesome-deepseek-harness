@@ -236,6 +236,7 @@ The hottest category — giving text-only models "eyes."
 | [12lai12/dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) | True session deletion for DSH desktop on Windows: single or bulk delete lands in the system Recycle Bin with one-click restore; child sessions cascade and running sessions stay protected. Install: `dsh plugin add dsh-bulk-session-delete` (npm: `dsh-bulk-session-delete`, MIT, DSH >=0.3.0-rc.2). | 0 |
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate images, and compare models. Install: `dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu` (npm: `@sinogate/dsh-plugin-shenkongdu`). | 3 |
+| [ShBxy/dsh-mails-dev](https://github.com/ShBxy/dsh-mails-dev) | Adds five host-only mails.dev email tools to DSH for sending mail, searching/reading an inbox, and waiting for verification codes. Install: `dsh plugin --profile web add github:ShBxy/dsh-mails-dev` (v0.2.0, MIT). | 0 |
 
 ### 📚 Skills
 
