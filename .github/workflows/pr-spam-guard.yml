@@ -2,7 +2,9 @@ name: PR Spam Guard
 
 # Advisory audit of every incoming pull request, posted as a comment for
 # maintainers: submitter profile age, recent cross-repo PR blast patterns, and
-# repeated-title submissions. Does not auto-close; judgement stays with humans.
+# repeated-title submissions. Enforces the standing anti-spam policy: submitters
+# with a mass-submission pattern (>=10 PRs/14d, same title to >=5 repos, or
+# >=5 awesome-* PRs/14d) are closed directly without review.
 # Bot-authored automation PRs (curator drafts, dependency updates) are skipped.
 
 on:
@@ -86,6 +88,43 @@ jobs:
               ``,
               `_This is an advisory. Maintainer judgement is required to merge or close._`,
             ].filter(Boolean).join('\n');
+
+            // 5. Enforce the maintainers' standing anti-spam policy: submitters
+            // who open a large volume of PRs within 14 days are closed directly
+            // without review (no human judgement needed for these patterns).
+            const sameTitleRepos = titleHits.data.items.length;
+            const volumeBlast  = recentPRs.length >= 10;
+            const titleBlast   = sameTitleRepos >= 5;
+            const awesomeBlast = awesomePRs.length >= 5;
+            if (volumeBlast || titleBlast || awesomeBlast) {
+              console.log(`Enforcing auto-close: volume=${volumeBlast} (${recentPRs.length} PRs/14d), titleBlast=${titleBlast} (${sameTitleRepos} repos), awesomeBlast=${awesomeBlast} (${awesomePRs.length} awesome-* PRs)`);
+              const closeNote = [
+                `### 🛂 PR Spam Guard: auto-closed under the standing anti-spam policy`,
+                ``,
+                `This pull request was closed automatically, without review, because the submitter shows a mass-submission pattern within the last 14 days:`,
+                ``,
+                `- **${recentPRs.length} pull requests** opened across GitHub in the last 14 days${titleBlast ? `, including the **same title submitted to ${sameTitleRepos} repositories**` : ''}${awesomeBlast ? ` and **${awesomePRs.length} pull requests to awesome-* lists**` : ''}.`,
+                ``,
+                `If this submission is genuine, please wait out the 14-day window and open one well-scoped pull request, or contact a maintainer first. Thank you for understanding.`,
+                ``,
+                `_Automated action under the repository's standing policy; a maintainer can reopen if this was a false positive._`,
+              ].join('\n');
+              const fullBody = body + '\n\n---\n\n' + closeNote;
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.payload.pull_request.number,
+                body: fullBody,
+              });
+              await github.rest.pulls.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: context.payload.pull_request.number,
+                state: 'closed',
+              });
+              console.log(`Auto-closed PR #${context.payload.pull_request.number}`);
+              return;
+            }
 
             await github.rest.issues.createComment({
               owner: context.repo.owner,
