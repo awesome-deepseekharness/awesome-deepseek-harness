@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-21; Chinese 2026-12-21. Star counts are snapshots, not live data.
+README last commits: English 2026-12-24; Chinese 2026-12-24. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -346,11 +346,11 @@ Stars (README snapshot): 0
 
 Repository: https://github.com/OakcoderX/solopup-memory
 
-MIT public-beta text memory for DSH with original-source references, project scopes and correction history; `dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts`
+MIT stable v0.32.0 workspace memory for DSH, with source-linked active agreements, correction history and project scope; check host [compatibility](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md) before `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`
 
-面向DSH的MIT文字记忆公开测试版，保留原话来源、项目范围与修订历史；`dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts`
+面向 DSH 的 MIT 正式版 v0.32.0 工作区记忆，支持带原话出处的现行约定、修订历史和项目范围；安装前核对[宿主兼容性](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md)：`dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`
 
-Stars (README snapshot): 1
+Stars (README snapshot): 4
 
 
 ### dongsheng123132/task-passport
@@ -963,6 +963,17 @@ Repository: https://github.com/radres/dsh-plugin-call-me
 Rings your real phone: `call_me` and `text_me` tools, plus optional calls when a run stops or waits for approval; the spoken answer is transcribed back into the run. Needs the paid /call-me app (iPhone, Android). Install: `dsh plugin --profile web add github:radres/dsh-plugin-call-me`
 
 给你的真实手机打电话：`call_me` / `text_me` 工具，另可在运行结束或等待审批时来电，口头回答转写后回到会话。需要付费的 /call-me 手机应用（iPhone、Android）。安装：`dsh plugin --profile web add github:radres/dsh-plugin-call-me`
+
+Stars (README snapshot): 8
+
+
+### octer-ai/octer-ads-dsh
+
+Repository: https://github.com/octer-ai/octer-ads-dsh
+
+View ad spend, clicks and conversions by campaign in the Harness sidebar and compare weeks in chat via OCTER. Install with `dsh plugin --profile web add octer-ads-dsh`.
+
+通过 OCTER 在 Harness 侧栏按广告系列查看花费、点击和转化，在对话中对比两周表现。安装命令为 `dsh plugin --profile web add octer-ads-dsh`。
 
 Stars (README snapshot): 8
 
@@ -1623,6 +1634,17 @@ Repository: https://github.com/BullModel/dsh-plugin-bullmodel
 Multi-model OpenAI- & Anthropic-compatible LLM provider & token pricing plugin for DSH (226+ models via one API key; `dsh.bundle.patch` -> `cordis.patch.yml`, MIT). Install: `dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`.
 
 多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。
+
+Stars (README snapshot): 0
+
+
+### wayblink/kanbanplus
+
+Repository: https://github.com/wayblink/kanbanplus
+
+Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh`
+
+人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh`
 
 Stars (README snapshot): 0
 

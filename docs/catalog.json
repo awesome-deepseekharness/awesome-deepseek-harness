@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-21",
-    "zh": "2026-12-21"
+    "en": "2026-12-24",
+    "zh": "2026-12-24"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 59,
   "firstStarGoal": 100,
-  "total": 193,
+  "total": 195,
   "groups": [
     {
       "id": "MKT",
@@ -288,10 +288,10 @@
         {
           "name": "OakcoderX/solopup-memory",
           "url": "https://github.com/OakcoderX/solopup-memory",
-          "desc": "MIT public-beta text memory for DSH with original-source references, project scopes and correction history; `dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts`",
-          "stars": 1,
+          "desc": "MIT stable v0.32.0 workspace memory for DSH, with source-linked active agreements, correction history and project scope; check host [compatibility](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md) before `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`",
+          "stars": 4,
           "zhName": "OakcoderX/solopup-memory",
-          "zhDesc": "面向DSH的MIT文字记忆公开测试版，保留原话来源、项目范围与修订历史；`dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts`"
+          "zhDesc": "面向 DSH 的 MIT 正式版 v0.32.0 工作区记忆，支持带原话出处的现行约定、修订历史和项目范围；安装前核对[宿主兼容性](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md)：`dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`"
         },
         {
           "name": "dongsheng123132/task-passport",
@@ -759,6 +759,14 @@
           "stars": 8,
           "zhName": "radres/dsh-plugin-call-me",
           "zhDesc": "给你的真实手机打电话：`call_me` / `text_me` 工具，另可在运行结束或等待审批时来电，口头回答转写后回到会话。需要付费的 /call-me 手机应用（iPhone、Android）。安装：`dsh plugin --profile web add github:radres/dsh-plugin-call-me`"
+        },
+        {
+          "name": "octer-ai/octer-ads-dsh",
+          "url": "https://github.com/octer-ai/octer-ads-dsh",
+          "desc": "View ad spend, clicks and conversions by campaign in the Harness sidebar and compare weeks in chat via OCTER. Install with `dsh plugin --profile web add octer-ads-dsh`.",
+          "stars": 8,
+          "zhName": "octer-ai/octer-ads-dsh",
+          "zhDesc": "通过 OCTER 在 Harness 侧栏按广告系列查看花费、点击和转化，在对话中对比两周表现。安装命令为 `dsh plugin --profile web add octer-ads-dsh`。"
         },
         {
           "name": "pitetow/dsh-notify-on-complete",
@@ -1239,9 +1247,17 @@
           "stars": 0,
           "zhName": "BullModel/dsh-plugin-bullmodel",
           "zhDesc": "多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。"
+        },
+        {
+          "name": "wayblink/kanbanplus",
+          "url": "https://github.com/wayblink/kanbanplus",
+          "desc": "Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh`",
+          "stars": 0,
+          "zhName": "wayblink/kanbanplus",
+          "zhDesc": "人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh`"
         }
       ],
-      "count": 78,
+      "count": 80,
       "prefix": "U7"
     },
     {
