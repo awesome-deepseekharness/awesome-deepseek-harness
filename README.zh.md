@@ -100,7 +100,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) | dsh 有界分层、审批门控、可审计的跨会话记忆，支持冻结快照注入（`dsh plugin --profile web add dsh-memento` 安装） | 90 |
 | [Sev7eEn7/dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) | 为 DSH 0.2.1-alpha.1 过滤工具输出、裁剪陈旧上下文并按需披露技能。 安装：`dsh plugin --profile headless add dsh-sieve@0.1.0`。 | 64 |
 | [lo2589/knowledge_database](https://github.com/lo2589/knowledge_database) | 在对话里点一句就成为右栏知识树里的一张卡；Ctrl 拖框把多句合成一张卡，每张卡都能跳回原句，整棵树可导出 Markdown、Mermaid、JSON、PDF。需先按仓库说明跑 `setup.sh`（Python 3.11 + FastNode）。安装：`./setup.sh` 后跑 `./dsh-install.sh`。 | 0 |
-| [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | 面向DSH的MIT文字记忆公开测试版，保留原话来源、项目范围与修订历史；`dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts` | 1 |
+| [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | 面向 DSH 的 MIT 正式版 v0.32.0 工作区记忆，支持带原话出处的现行约定、修订历史和项目范围；安装前核对[宿主兼容性](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md)：`dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts` | 4 |
 | [dongsheng123132/task-passport](https://github.com/dongsheng123132/task-passport) | 任务状态护照 + 离线 TaskPack 交接：有版本的任务状态留在本地，交接时打包成单文件离线包，另一台机器或另一个 harness 直接落地，机器级事实在打包时降级为未证；安装 `dsh plugin --profile web add task-passport@0.3.2` | 10 |
 | [gezi-wen/sage-mem](https://github.com/gezi-wen/sage-mem) | 跨会话记忆：每条记忆是一个本地 Markdown 文件，只把命中的段落注入上下文；类型化记忆 + 自定义 tags，可通过 `dsh plugin add sage-mem` 安装 | 32 |
 | [wobuxcm/dsh-incognito](https://github.com/wobuxcm/dsh-incognito) | 按会话无痕模式：记忆带入/写入双开关独立控制（阻断 AgentMemory 注入与上报）、顶栏一键开关、可见性隔离与实时阅后即焚 | 0 |
