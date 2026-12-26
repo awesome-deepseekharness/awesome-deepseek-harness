@@ -103,6 +103,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | 面向 DSH 的 MIT 正式版 v0.32.0 工作区记忆，支持带原话出处的现行约定、修订历史和项目范围；安装前核对[宿主兼容性](https://github.com/OakcoderX/solopup-memory/blob/main/docs/guides/quickstart.en.md)：`dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts` | 4 |
 | [dongsheng123132/task-passport](https://github.com/dongsheng123132/task-passport) | 任务状态护照 + 离线 TaskPack 交接：有版本的任务状态留在本地，交接时打包成单文件离线包，另一台机器或另一个 harness 直接落地，机器级事实在打包时降级为未证；安装 `dsh plugin --profile web add task-passport@0.3.2` | 10 |
 | [gezi-wen/sage-mem](https://github.com/gezi-wen/sage-mem) | 跨会话记忆：每条记忆是一个本地 Markdown 文件，只把命中的段落注入上下文；类型化记忆 + 自定义 tags，可通过 `dsh plugin add sage-mem` 安装 | 32 |
+| [RIVER233/SpillCue](https://github.com/RIVER233/SpillCue) | 为 DSH 的 Bash 和 web_fetch 长输出生成摘录，可凭引用按行找回省略内容。[发行包](https://github.com/RIVER233/SpillCue/releases/tag/v0.6.3)默认仅观察 Bash，用 `dsh plugin --profile headless add "$PWD/spillcue-0.6.3.tgz"` 安装。 | 2 |
 | [wobuxcm/dsh-incognito](https://github.com/wobuxcm/dsh-incognito) | 按会话无痕模式：记忆带入/写入双开关独立控制（阻断 AgentMemory 注入与上报）、顶栏一键开关、可见性隔离与实时阅后即焚 | 0 |
 
 ### 🎨 Web UI、皮肤与桌面宠物
