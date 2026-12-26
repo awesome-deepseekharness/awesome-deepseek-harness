@@ -261,6 +261,7 @@ The hottest category — giving text-only models "eyes."
 | [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | Mistake ledger skill for DSH: a repeat failure becomes a Markdown entry whose key field is the detection signal — how to recognise the same wall in three seconds — plus the command that gets you off it; entries are retrieved before similar tasks. Install under `.dsh/skills/dsh-pitfall-memory` | 0 |
 | [PerryLink/dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | Industry and company research domain pack for dsh: methodology skills, industry-chain mapping, public-source policy/news tracking, company research cards and auditable research reports; research only, not investment advice. Install: `dsh plugin --profile web add dsh-industry-research@0.3.41`. | 231 |
 | [12lai12/dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) | One-click DSH installer for the doc-work office-document skill (Word/PPT/Excel/PDF): template filling, conversion, batch edits and deliverable checks; MS Office and WPS both measured on Windows. Install: `dsh plugin add dsh-plugin-doc-work` (npm: `dsh-plugin-doc-work`, MIT). | 0 |
+| [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) | Research creators and reader questions on Xiaohongshu, Douyin and Bilibili with the root `SKILL.md` and local MCP (use the Chrome + DeepSeek Harness setup in README.zh-CN.md). Live reads require Hongyan Pro. | 0 |
 
 ### 🚀 Apps & Runtimes Built on DSH
 
