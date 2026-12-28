@@ -238,6 +238,7 @@ The hottest category — giving text-only models "eyes."
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate images, and compare models. Install: `dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu` (npm: `@sinogate/dsh-plugin-shenkongdu`). | 3 |
 | [Chaos-of-Nothingness/dsh-zenith-mode](https://github.com/Chaos-of-Nothingness/dsh-zenith-mode) | Zen模式 agent preset: each turn starts with a fresh context and reloads optional tools on demand, keeping only persistent Bash and `tools`; on Windows it bundles GNU Bash. Install: `dsh plugin --profile web add dsh-zenith-mode`. | 0 |
+| [Big-Dao/dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) | Runs Windows DSH desktop sessions inside a WSL 2 distro: POSIX login shell instead of PowerShell/cmd, direct ext4 file access, in-distro GUI terminals, and bubblewrap + systemd user scope for restricted commands (fails closed without bubblewrap); `dsh.bundle` manifest, `engines.dsh >=0.4.0-rc.1`. Install: `dsh plugin add dsh-plugin-wsl-env` | 28 |
 
 ### 📚 Skills
 

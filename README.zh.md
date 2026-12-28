@@ -238,6 +238,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | 人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。 | 3 |
 | [Chaos-of-Nothingness/dsh-zenith-mode](https://github.com/Chaos-of-Nothingness/dsh-zenith-mode) | Zen模式 agent 预设：每回合都从干净上下文开始并重新按需装载工具，只常驻持久 Bash 与 `tools`；Windows 随包提供 GNU Bash。安装：`dsh plugin --profile web add dsh-zenith-mode`。 | 0 |
+| [Big-Dao/dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) | 让 Windows 版 DSH 桌面端会话在 WSL 2 发行版中运行：模型使用 POSIX 登录 shell 而非 PowerShell/cmd，直接读取发行版 ext4 文件，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 中运行（缺少 bubblewrap 时失败关闭）；声明 `dsh.bundle` 清单，`engines.dsh >=0.4.0-rc.1`。安装：`dsh plugin add dsh-plugin-wsl-env` | 28 |
 
 ### 📚 Skills 与技能包
 
