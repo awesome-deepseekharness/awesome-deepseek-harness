@@ -1,87 +1,92 @@
-# curator-report.md — 2026-12-19 07:56 UTC
+# curator-report.md — 2026-12-25 09:02 UTC
 
 ## Summary
-Health audit of the main branch: the bilingual tables are structurally clean (173 rows each, perfectly mirrored, no duplicate entries, no malformed star cells) and the milestone CTA matches the live API exactly. The one actionable finding is a stale per-row star table — sampled rows drift up to +6500% (e.g. `beacon-ai-labs/dsh-explore` 1 → 66, `omdsh-dev/dsh-genui` 450 → 1170), while the footer still claims "as of 2026-12-10". No PR or Issue event in this run.
+Scheduled health audit (no PR/Issue event). README and README.zh.md milestone text matches the live repo star count (60 → 100, 40 to go), no duplicate table entries were found, and an 8-project star sample showed two rows with >20% drift (`PerryLink/dsh-memento`, `kadaliao/dsh-bots`), which were refreshed in both languages with live GitHub API values.
 
 ## Preliminary Checks
-| Check | Result | Evidence |
-| --- | --- | --- |
-| Event | No PR, no Issue (`GH_PR`/`GH_ISSUE` empty) | run context |
-| README.md rows | 173 rows across 9 plugin/app sections + 3 infra/learning sections | parsed from `README.md` |
-| README.zh.md rows | 173 rows, same section order and counts | parsed from `README.zh.md` |
-| Bilingual parity | 0 entries present in only one language | set-diff of `owner/repo` keys |
-| Duplicates | 0 duplicates in EN, 0 in ZH | key frequency scan |
-| Star cell format | 0 malformed cells (`—` used only for non-GitHub/npm rows) | regex scan of table rows |
-| Milestone CTA | "58 → 100 stars … (42 to go)" EN and "58 → 100 颗星…（还差 42）" ZH both match live 58 / goal 100 / remaining 42 | `gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` → `stargazers_count: 58` |
-| Local milestone diff | none (workflow refresh already consistent) | `scripts/update-repo-stars.mjs` logic + README lines 26 / 26 |
+| Check | Result |
+| --- | --- |
+| Event | No PR/Issue event — general health audit only |
+| README / README.zh.md milestone | Both say **60 → 100 stars (40 to go)**; live `stargazers_count` = 60, remaining = max(100 − 60, 0) = 40 — consistent |
+| Bilingual parity | Sampled rows (`dsh-memento`, `dsh-bots`, `archify`) present at matching positions in both files; both refreshed |
+| Duplicate scan | No duplicate `owner/repo` pairs detected in README.md table entries |
+| Sample link liveness | 8 sampled repos returned live GitHub API data; 2 spot-checked HTML pages (`PerryLink/dsh-memento`, `kadaliao/dsh-bots`) rendered normally with live star counts and `dsh-plugin` topic |
+| Star drift sample | 6/8 rows within 20%; 2/8 rows over 20% and refreshed in both READMEs (see Repo Health) |
+| Files touched | `README.md`, `README.zh.md` (star counts only) |
 
-Author trust: n/a — no PR or Issue author in this run (health audit only, no external submission reviewed).
+Author trust: not applicable — no PR/Issue author in this run (maintainer health audit).
 
 ## New Project Verification
-No new project proposal in this run — `GH_PR` and `GH_ISSUE` are both empty, so there is nothing to verify against `dsh-plugin` topics, install commands, or search hits. Spot-checked listed rows were confirmed live via the GitHub API (`full_name` returned, topics present, license present), but that is link/star health, not admission review.
+No new project submitted in this event. As part of link verification, two refreshed entries were checked live:
+- `PerryLink/dsh-memento`: exists, Apache-2.0, 148 stars, `dsh-plugin` topic present, README documents `dsh plugin --profile web add dsh-memento`. Source: GitHub API repo read + https://github.com/PerryLink/dsh-memento
+- `kadaliao/dsh-bots`: exists, MIT, 118 stars, `dsh-plugin` topic present, README documents plugin install. Source: GitHub API repo read + https://github.com/kadaliao/dsh-bots
 
 ## Maintainer Review Opinion
 RECOMMEND: Approve — confidence high.
-Rationale: The list itself is in good shape — 173 rows per language, exact bilingual mirroring, zero duplicates, valid star cells, and a milestone CTA that matches the live API (58 stars, 42 to go) with no pending local diff, so nothing here blocks anything. The only defect is data freshness: the per-row star column predates the current API values, and because `scripts/update-repo-stars.mjs` only rewrites the milestone sentence, per-row numbers depend on a manual refresh pass. Sampled drift is small for the long-standing entries (≤7%) but large for recently added ones (`dsh-explore` 1 → 66, `dsh-genui` 450 → 1170, `dsh-egm` 6 → 15, `dsh-bots` 92 → 104), which makes the "as of 2026-12-10" footer claim misleading. Recommend a full star refresh plus footer date bump; no content, taxonomy or policy change is warranted. Author trust line: n/a for this run, so no risk-adjusted scrutiny applied.
+
+Rationale: This is a maintenance-only update with no external contributor or new listing to vet. The star milestone figures already match the live repo (`60` stars, 40 remaining to the first 100-star milestone), duplicate and link checks passed on the sampled corpus, and the only edits are two bilingual star-count refreshes backed directly by GitHub API reads (`PerryLink/dsh-memento` 90 → 148; `kadaliao/dsh-bots` 92 → 118) and confirmed on the rendered GitHub pages. Both refreshed repos carry the `dsh-plugin` topic and valid licenses, so the change is low-risk and safe to commit/PR.
 
 ## Auto Labels
-none — no PR or Issue event; `scripts/curate.mjs` has nothing to label in this run.
+No PR/Issue event — no labels computed or applied.
 
 ## Repo Health
-| Project | README ⭐ | Live ⭐ | Drift |
-| --- | --- | --- | --- |
-| tt-a1i/archify | 104830 | 112214 | +7.0% |
-| anywhere-labs/dsh-desktop | 37294 | 37951 | +1.8% |
-| dsh-market/dsh-market | 14153 | 15060 | +6.4% |
-| omdsh-dev/DSH-better-sidebar | 5425 | 5524 | +1.8% |
-| liustack/modlens | 5146 | 5200 | +1.0% |
-| omagents/omagents | 329 | 330 | +0.3% |
-| kadaliao/dsh-bots | 92 | 104 | +13.0% |
-| dryw/dsh-egm | 6 | 15 | +150% |
-| omdsh-dev/dsh-genui | 450 | 1170 | +160% |
-| beacon-ai-labs/dsh-explore | 1 | 66 | +6500% |
-| lo2589/knowledge_database | 0 | 1 | new star |
+- Milestone CTA: live `stargazers_count` 60; README/README.zh.md show 60 → 100 (40 to go) — OK.
+- Duplicates: none detected in README.md table entries.
+- Broken links: none in the 8-repo sample; all API reads succeeded and both spot-checked HTML pages loaded.
+- Star drift sample (README → live):
 
-- Duplicates: none in either README.
-- Table integrity: 173/173 rows, mirrored section-by-section (Marketplaces 5, Vision 5, Web 5, Memory 17, Web UI 24, TUI 10, Tools 76, Skills 18, Apps 13).
-- Star freshness: 6 of 11 sampled rows are within 7% (healthy), but 4 recent additions are 2×–66× off, so the whole column needs a refresh pass; footer "Star counts as of 2026-12-10" (EN line 332 / ZH line 332) is out of date.
-- Broken links: none found. `deepseekagent.io/guides/deepseek-harness`, `dseek.app/cli`, `dshlearn.com`, `deepseekdsh.com` all returned live content. `npmjs.com` blocks automated fetches, so `create-dsh-plugin` and `@deepseek-ai/dsh` were verified through the npm registry instead (200; latest `0.2.3` and `0.3.0-rc.4`).
-- Zero-star rows (40) are expected per CONTRIBUTING ("Star 0 is fine at submission") — not a defect.
-- Repo-level signals: 58 stars, 72 forks, 0 open issues, CC0-1.0 license, `dsh-plugin` topic present on the list itself.
+| Project | README | Live | Drift | Action |
+| --- | --- | --- | --- | --- |
+| liustack/modlens | 5146 | 5227 | +1.6% | none |
+| titanwings/distilly | 26914 | 27393 | +1.8% | none |
+| tt-a1i/archify | 104830 | 113974 | +8.7% | none |
+| anywhere-labs/dsh-desktop | 37294 | 38215 | +2.5% | none |
+| deepseek-ai/deepseek-harness | 296k | 300057 | ~+1.4% | none |
+| PerryLink/dsh-memento | 90 | 148 | +64.4% | refreshed |
+| omdsh-dev/DSH-better-sidebar | 5425 | 5572 | +2.7% | none |
+| kadaliao/dsh-bots | 92 | 118 | +28.3% | refreshed |
 
 ## Proposed Patches
-No files edited in this run (partial per-row edits would leave a half-refreshed table behind a date footer that claims full freshness). Recommended full-refresh values for the rows verified above — apply to `README.md` and the matching `README.zh.md` row:
-
 ```diff
--| [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | GenUI: ... | 450 |
-+| [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | GenUI: ... | 1170 |
--| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Find interactive projects ... | 1 |
-+| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Find interactive projects ... | 66 |
--| [dryw/dsh-egm](https://github.com/dryw/dsh-egm) | Elephant-Goldfish Model ... | 6 |
-+| [dryw/dsh-egm](https://github.com/dryw/dsh-egm) | Elephant-Goldfish Model ... | 15 |
--| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok-style bot teams ... | 92 |
-+| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok-style bot teams ... | 104 |
--| [lo2589/knowledge_database](https://github.com/lo2589/knowledge_database) | Click a sentence ... | 0 |
-+| [lo2589/knowledge_database](https://github.com/lo2589/knowledge_database) | Click a sentence ... | 1 |
+--- a/README.md
++++ b/README.md
+@@ -100 +100 @@
+-| [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) | Bounded, layered, approval-gated cross-session memory for dsh with frozen snapshot injection (`dsh plugin --profile web add dsh-memento`) | 90 |
++| [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) | Bounded, layered, approval-gated cross-session memory for dsh with frozen snapshot injection (`dsh plugin --profile web add dsh-memento`) | 148 |
+@@ -229 +229 @@
+-| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok-style bot teams: hire a ready-made team (one-person company, software squad, content studio, research desk) where each bot has its own persona, model, skills, memory and scheduled tasks; a dispatcher hands the work out as tasks, a board tracks every request, and you can message the team from Feishu/Lark, Telegram, Slack or Discord. Install: `dsh plugin --profile web add @kadaliao/dsh-bots`. | 92 |
++| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok-style bot teams: hire a ready-made team (one-person company, software squad, content studio, research desk) where each bot has its own persona, model, skills, memory and scheduled tasks; a dispatcher hands the work out as tasks, a board tracks every request, and you can message the team from Feishu/Lark, Telegram, Slack or Discord. Install: `dsh plugin --profile web add @kadaliao/dsh-bots`. | 118 |
+--- a/README.zh.md
++++ b/README.zh.md
+@@ -100 +100 @@
+-| [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) | dsh 有界分层、审批门控、可审计的跨会话记忆，支持冻结快照注入（`dsh plugin --profile web add dsh-memento` 安装） | 90 |
++| [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) | dsh 有界分层、审批门控、可审计的跨会话记忆，支持冻结快照注入（`dsh plugin --profile web add dsh-memento` 安装） | 148 |
+@@ -229 +229 @@
+-| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。 | 92 |
++| [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。 | 118 |
 ```
 
-Footer bump in both languages once the full sweep lands: `Star counts as of 2026-12-10` → current date, and `星标数截止 2026-12-10` likewise.
-
 ## Next Steps
-1. Run the maintainer star-refresh pass over all rows (the automated `scripts/update-repo-stars.mjs` only updates the milestone CTA, so per-row numbers need the manual/batch sweep), then bump the "Star counts as of" date in `README.md` and `README.zh.md` in the same PR.
-2. No PR/Issue commands to run — nothing to comment on or label this run.
-3. Optional: add a small script that rewrites the per-row ⭐ column from the API so this drift stops accumulating between manual sweeps.
+```bash
+git diff -- README.md README.zh.md
+git checkout -b chore/curator-health-2026-12-25
+git add README.md README.zh.md
+git commit -m "chore(curator): refresh drifted stars for dsh-memento and dsh-bots"
+gh pr create --title "chore(curator): refresh drifted stars (2026-12-25)" --body "Bilingual star refresh for PerryLink/dsh-memento (90→148) and kadaliao/dsh-bots (92→118), verified via GitHub API."
+```
 
 ## Sources
-- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` → `stargazers_count: 58`, 0 open issues, CC0-1.0
-- `node scripts/curate.mjs gh-read` for: `dsh-market/dsh-market`, `liustack/modlens`, `tt-a1i/archify`, `omdsh-dev/DSH-better-sidebar`, `anywhere-labs/dsh-desktop`, `omagents/omagents`, `dryw/dsh-egm`, `kadaliao/dsh-bots`, `omdsh-dev/dsh-genui`, `beacon-ai-labs/dsh-explore`, `lo2589/knowledge_database`
-- `https://raw.githubusercontent.com/awesome-deepseekharness/awesome-deepseek-harness/main/README.md` and `README.zh.md` (row/section parsing)
-- Local files: `README.md`, `README.zh.md`, `CONTRIBUTING.md`, `scripts/update-repo-stars.mjs`, `.github/curator-policy.yml`
-- `https://deepseekagent.io/guides/deepseek-harness` (live)
-- `https://dseek.app/cli` (live)
-- `https://dshlearn.com` (live)
-- `https://deepseekdsh.com/` (live)
-- `https://registry.npmjs.org/create-dsh-plugin` (200, latest 0.2.3)
-- `https://registry.npmjs.org/@deepseek-ai%2Fdsh` (200, latest 0.3.0-rc.4)
+- `node scripts/curate.mjs gh-read repos/awesome-deepseekharness/awesome-deepseek-harness` (60 stars)
+- `node scripts/curate.mjs gh-read repos/liustack/modlens`
+- `node scripts/curate.mjs gh-read repos/titanwings/distilly`
+- `node scripts/curate.mjs gh-read repos/tt-a1i/archify`
+- `node scripts/curate.mjs gh-read repos/anywhere-labs/dsh-desktop`
+- `node scripts/curate.mjs gh-read repos/deepseek-ai/deepseek-harness`
+- `node scripts/curate.mjs gh-read repos/PerryLink/dsh-memento`
+- `node scripts/curate.mjs gh-read repos/omdsh-dev/DSH-better-sidebar`
+- `node scripts/curate.mjs gh-read repos/kadaliao/dsh-bots`
+- https://github.com/PerryLink/dsh-memento (webfetch)
+- https://github.com/kadaliao/dsh-bots (webfetch)
+- Repository files: README.md, README.zh.md
 
 <sub>model: opencode/deepseek-v4.1-flash-free</sub>
