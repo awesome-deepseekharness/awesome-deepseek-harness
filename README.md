@@ -238,6 +238,7 @@ The hottest category — giving text-only models "eyes."
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | Shared event-sourced kanban board (`/kb`) and `/kb-loop` continuous multi-model worktree pipeline with right-sidebar panel and live Web UI. Install: `npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate images, and compare models. Install: `dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu` (npm: `@sinogate/dsh-plugin-shenkongdu`). | 3 |
 | [Chaos-of-Nothingness/dsh-zenith-mode](https://github.com/Chaos-of-Nothingness/dsh-zenith-mode) | Zen模式 agent preset: each turn starts with a fresh context and reloads optional tools on demand, keeping only persistent Bash and `tools`; on Windows it bundles GNU Bash. Install: `dsh plugin --profile web add dsh-zenith-mode`. | 0 |
+| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | Host-only runtime supervisor for DeepSeek Harness: a separate supervisor model injects context-aware bilingual notices when the main model stays silent across tool loops, uses filler phrases, repeats a doom loop, or closes a turn on an unresolved tool error. Install from npm: dsh-whip-supervisor@0.3.1. | 2 |
 
 ### 📚 Skills
 

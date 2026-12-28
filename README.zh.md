@@ -238,6 +238,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) | 人机共享的事件溯源看板（`/kb`）与 `/kb-loop` 多模型持续并发 worktree 流水线，内置 DSH 侧栏面板与实时 Web UI。安装：`npm i -g kanbanplus` + `dsh plugin add @wayblink/kanbanplus-dsh` | 0 |
 | [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。 | 3 |
 | [Chaos-of-Nothingness/dsh-zenith-mode](https://github.com/Chaos-of-Nothingness/dsh-zenith-mode) | Zen模式 agent 预设：每回合都从干净上下文开始并重新按需装载工具，只常驻持久 Bash 与 `tools`；Windows 随包提供 GNU Bash。安装：`dsh plugin --profile web add dsh-zenith-mode`。 | 0 |
+| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | DeepSeek Harness 宿主侧运行时监工：主模型在连续工具调用中保持静默、用敷衍短句应付、陷入死循环，或在未解决的工具报错后收尾时，由独立监工模型注入上下文相关的中英双语催促。npm 安装包：dsh-whip-supervisor@0.3.1。 | 2 |
 
 ### 📚 Skills 与技能包
 
