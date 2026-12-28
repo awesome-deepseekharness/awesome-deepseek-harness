@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-25; Chinese 2026-12-25. Star counts are snapshots, not live data.
+README last commits: English 2026-12-27; Chinese 2026-12-27. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -317,7 +317,7 @@ Bounded, layered, approval-gated cross-session memory for dsh with frozen snapsh
 
 dsh 有界分层、审批门控、可审计的跨会话记忆，支持冻结快照注入（`dsh plugin --profile web add dsh-memento` 安装）
 
-Stars (README snapshot): 90
+Stars (README snapshot): 148
 
 
 ### Sev7eEn7/dsh-sieve
@@ -373,6 +373,17 @@ Cross-session memory: every memory is a local Markdown file, only matching passa
 跨会话记忆：每条记忆是一个本地 Markdown 文件，只把命中的段落注入上下文；类型化记忆 + 自定义 tags，可通过 `dsh plugin add sage-mem` 安装
 
 Stars (README snapshot): 32
+
+
+### RIVER233/SpillCue
+
+Repository: https://github.com/RIVER233/SpillCue
+
+With DSH and pnpm on PATH, `dsh plugin --profile headless add spillcue@0.6.4` installs an observation-only Bash bundle. For previews and line recall use the [separate `spillcue run` workflow](https://github.com/RIVER233/SpillCue/blob/v0.6.4/README.md#L136-L166) instead.
+
+将 DSH 和 pnpm 加入 PATH 后，运行 `dsh plugin --profile headless add spillcue@0.6.4` 安装仅观察 Bash 的插件。需要摘录和按行回查时，请单独使用 [`spillcue run` 启动方式](https://github.com/RIVER233/SpillCue/blob/v0.6.4/README.zh-CN.md#L136-L166)。
+
+Stars (README snapshot): 2
 
 
 ### wobuxcm/dsh-incognito
@@ -1580,7 +1591,7 @@ Grok-style bot teams: hire a ready-made team (one-person company, software squad
 
 Grok 式 bot 团队：一键雇用现成团队（一人公司、研发小队、内容工作室、研究台），每个 bot 有自己的人设、模型、技能、记忆和定时任务；调度员把工作派成任务，看板跟踪每件事，还能在飞书、Telegram、Slack、Discord 里给团队派活。安装：`dsh plugin --profile web add @kadaliao/dsh-bots`。
 
-Stars (README snapshot): 92
+Stars (README snapshot): 118
 
 
 ### kadaliao/dsh-images
@@ -1680,6 +1691,17 @@ Adds a Shenkongdu provider for Chinese LLMs, plus tools to list models, generate
 为 DeepSeek Harness 增加深空渡国产模型提供商，以及列出模型、生图和对比模型的工具。安装：`dsh plugin --profile web add @sinogate/dsh-plugin-shenkongdu`（npm：`@sinogate/dsh-plugin-shenkongdu`）。
 
 Stars (README snapshot): 3
+
+
+### Chaos-of-Nothingness/dsh-zenith-mode
+
+Repository: https://github.com/Chaos-of-Nothingness/dsh-zenith-mode
+
+Zen模式 agent preset: each turn starts with a fresh context and reloads optional tools on demand, keeping only persistent Bash and `tools`; on Windows it bundles GNU Bash. Install: `dsh plugin --profile web add dsh-zenith-mode`.
+
+Zen模式 agent 预设：每回合都从干净上下文开始并重新按需装载工具，只常驻持久 Bash 与 `tools`；Windows 随包提供 GNU Bash。安装：`dsh plugin --profile web add dsh-zenith-mode`。
+
+Stars (README snapshot): 0
 
 
 ## Skills / Skills 与技能包
