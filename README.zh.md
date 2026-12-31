@@ -134,6 +134,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [ppy-web/dsh-audio-reactive](https://github.com/ppy-web/dsh-audio-reactive) | 基于 audioMotion-analyzer 的 DSH Web/Desktop 音频响应背景主题，支持流式朗读、音乐面板、语音听写、麦克风、浏览器共享音频与 Windows 本机声音采集，内置 17 套视觉预设与无操作沉浸遮罩；安装：dsh plugin add dsh-audio-reactive | 0 |
 | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | 在 DSH Desktop 引用侧聊消息、追溯分支并跟踪回信。用 `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus` 安装。 | 0 |
 | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 在 DSH 对话中搜索互动作品，在侧边栏试玩，并起草保留原作者署名的改编提示词。 `dsh plugin --profile web add @beacon-ai-labs/dsh-explore` | 1 |
+| [zexuanl070-del/dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) | 在 DSH 输入框提供提示词优化（五种模式、流式输出、可撤销、绝不自动发送），并在每条人类消息后追加结构化「意图理解单」，原话不改；安装：`dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter` | 0 |
 
 ### 🖥️ TUI 与桌面端
 
