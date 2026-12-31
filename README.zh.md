@@ -263,6 +263,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | 面向 DSH 的错题本技能：每次重复出现的失败沉淀成一条 Markdown 条目，最关键的是「检测信号」——三秒内怎么认出又撞上同一堵墙——以及脱离它的命令；同类任务开工前先检索。安装到 `.dsh/skills/dsh-pitfall-memory` | 0 |
 | [PerryLink/dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。 | 231 |
 | [12lai12/dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) | doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。安装：`dsh plugin add dsh-plugin-doc-work`（npm: `dsh-plugin-doc-work`，MIT）。 | 0 |
+| [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) | 面向科研课题组的纯 Markdown 五套记录（人·事·思·器·规）：零依赖 Python 只读体检、写前权限守卫、组内标准 Protocol 版本与系列管理，完整中英双语（MIT）。 | 4 |
 
 ### 🚀 集成 DSH 的应用与运行时
 
