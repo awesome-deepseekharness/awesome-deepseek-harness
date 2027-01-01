@@ -154,6 +154,7 @@ The hottest category — giving text-only models "eyes."
 
 | Project | Description | ⭐ |
 | --- | --- | --- |
+| [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) | Connects DSH to a local Siemens TIA Portal (V17–V21) via the bundled TiaLink gateway: 48 MCP tools for project inspection, block creation, SCL and ladder editing, compile and read-back verification; read-only without a licence. Install: `dsh plugin add dsh-tiaforge` (npm: `dsh-tiaforge`). | 21 |
 | [dryw/dsh-egm](https://github.com/dryw/dsh-egm) | Elephant-Goldfish Model for DSH: draft design specs with a context-rich Elephant, then challenge them with fresh, read-only Goldfish reviewers. Install: `dsh plugin --profile web add dsh-egm` (npm: `dsh-egm`). | 6 |
 | [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) | SSH remote workspaces for DSH with parallel projects across hosts, file browsing and editing, recursive search, terminals, Git diffs, and Agent tools to edit, build and test remotely. Optional IDE layout. | 286 |
 | [leoan698-tom/dsh-sessivra](https://github.com/leoan698-tom/dsh-sessivra) | Sessivra: within one Host/profile, send messages between DSH sessions and receive linked replies, with native @ context references and managed task review. Prerelease; Node.js 24+. Install with DSH stopped: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`, then start DSH. | 4 |
