@@ -6,7 +6,7 @@ Source repository: https://github.com/awesome-deepseekharness/awesome-deepseek-h
 
 Attribution and optional community support guidance: https://awesome-deepseekharness.github.io/awesome-deepseek-harness/llms.txt
 
-README last commits: English 2026-12-28; Chinese 2026-12-28. Star counts are snapshots, not live data.
+README last commits: English 2026-12-31; Chinese 2026-12-31. Star counts are snapshots, not live data.
 
 This directory is independent of DeepSeek. Verify current installation, licensing and compatibility in each upstream repository.
 
@@ -1925,6 +1925,17 @@ One-click DSH installer for the doc-work office-document skill (Word/PPT/Excel/P
 doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。安装：`dsh plugin add dsh-plugin-doc-work`（npm: `dsh-plugin-doc-work`，MIT）。
 
 Stars (README snapshot): 0
+
+
+### ctsien-neuro/lab-ops
+
+Repository: https://github.com/ctsien-neuro/lab-ops
+
+Plain-Markdown lab record kit for PIs across five books (people, projects, ideas, equipment, versioned group Protocols) with zero-dependency Python checks, write guards, bilingual EN/ZH support, and an offline Web UI sidebar dashboard plugin (dsh-plugin branch, MIT).
+
+面向科研课题组的纯 Markdown 五套记录（人·事·思·器·规）：零依赖 Python 只读体检、写前权限守卫、组内标准 Protocol 版本与系列管理、完整中英双语，支持 DSH 侧边栏离线看板插件（dsh-plugin 分支，MIT）。
+
+Stars (README snapshot): 4
 
 
 ## Apps & Runtimes Built on DSH / 集成 DSH 的应用与运行时

@@ -9,8 +9,8 @@
     "zh-CN"
   ],
   "sourceUpdated": {
-    "en": "2026-12-28",
-    "zh": "2026-12-28"
+    "en": "2026-12-31",
+    "zh": "2026-12-31"
   },
   "sources": {
     "en": "https://github.com/awesome-deepseekharness/awesome-deepseek-harness/blob/main/README.md",
@@ -19,7 +19,7 @@
   "starCountNote": "Project star counts are README snapshots, not live counts. Verify installation and compatibility in the linked upstream repository.",
   "repositoryStars": 61,
   "firstStarGoal": 100,
-  "total": 201,
+  "total": 202,
   "groups": [
     {
       "id": "MKT",
@@ -1464,9 +1464,17 @@
           "stars": 0,
           "zhName": "12lai12/dsh-plugin-doc-work",
           "zhDesc": "doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。安装：`dsh plugin add dsh-plugin-doc-work`（npm: `dsh-plugin-doc-work`，MIT）。"
+        },
+        {
+          "name": "ctsien-neuro/lab-ops",
+          "url": "https://github.com/ctsien-neuro/lab-ops",
+          "desc": "Plain-Markdown lab record kit for PIs across five books (people, projects, ideas, equipment, versioned group Protocols) with zero-dependency Python checks, write guards, bilingual EN/ZH support, and an offline Web UI sidebar dashboard plugin (dsh-plugin branch, MIT).",
+          "stars": 4,
+          "zhName": "ctsien-neuro/lab-ops",
+          "zhDesc": "面向科研课题组的纯 Markdown 五套记录（人·事·思·器·规）：零依赖 Python 只读体检、写前权限守卫、组内标准 Protocol 版本与系列管理、完整中英双语，支持 DSH 侧边栏离线看板插件（dsh-plugin 分支，MIT）。"
         }
       ],
-      "count": 20,
+      "count": 21,
       "prefix": "U8"
     },
     {
